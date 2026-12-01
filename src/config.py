@@ -25,6 +25,7 @@ PATRON_CSV_CRUDOS: str = str(DIR_DATOS / "raw" / "**" / "*.csv")
 RUTA_TENSORES: Path = DIR_DATOS / "processed" / "tensores_no2_v2.npz"
 RUTA_ESCALADOR: Path = DIR_DATOS / "processed" / "scaler_params.json"
 RUTA_MUESTRA: Path = DIR_DATOS / "sample_data.parquet"
+RUTA_DATOS_WEB: Path = RAIZ / "web" / "data" / "ventanas_reales.json"
 
 SEMILLA: int = 42
 

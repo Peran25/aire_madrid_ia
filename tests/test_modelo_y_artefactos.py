@@ -27,6 +27,7 @@ def test_clonar_arquitectura_gru_v2() -> None:
     modelo_k3 = tf.keras.Model(inputs=[inp_pasado, inp_futuro], outputs=salida, name="test_gru")
     modelo_tf = clonar_arquitectura_a_tf_keras(modelo_k3)
     transferir_pesos(modelo_k3, modelo_tf)
+    assert not modelo_tf.get_layer("ln_1")._fused  # evita NaN en TensorFlow.js
 
     rng = np.random.default_rng(123)
     xp = rng.standard_normal((2, 24, 40)).astype(np.float32)
@@ -42,19 +43,27 @@ def test_artefactos_web_tfjs_existen_y_son_validos() -> None:
     ruta_web = Path("web/modelo_tfjs")
     model_json = ruta_web / "model.json"
     scaler_json = ruta_web / "scaler_params.json"
-    shard_bin = ruta_web / "group1-shard1of1.bin"
 
     assert model_json.exists(), "Falta web/modelo_tfjs/model.json"
     assert scaler_json.exists(), "Falta web/modelo_tfjs/scaler_params.json"
-    assert shard_bin.exists(), "Falta web/modelo_tfjs/group1-shard1of1.bin"
 
     datos_modelo = json.loads(model_json.read_text(encoding="utf-8"))
     assert datos_modelo["format"] == "graph-model"
+
+    # Cada fragmento de pesos que declara el model.json debe existir (su numero depende del exportador)
+    fragmentos = [ruta for grupo in datos_modelo["weightsManifest"] for ruta in grupo["paths"]]
+    assert fragmentos
+    for fragmento in fragmentos:
+        assert (ruta_web / fragmento).exists(), f"Falta web/modelo_tfjs/{fragmento}"
 
     datos_scaler = json.loads(scaler_json.read_text(encoding="utf-8"))
     estaciones = datos_scaler["cols_estacion"]
     assert [e["col"] for e in datos_scaler["estaciones_info"]] == estaciones
     assert len(datos_scaler["mean"]) == len(datos_scaler["cols_continuas"])
+
+    # FusedBatchNormV3 sin media/varianza (LayerNormalization fusionada) da NaN en TensorFlow.js
+    operaciones = {nodo["op"] for nodo in datos_modelo["modelTopology"]["node"]}
+    assert "FusedBatchNormV3" not in operaciones, "Reexporta el modelo: la LayerNorm sigue fusionada"
 
     # El modelo publicado debe esperar las mismas variables que describe el escalador
     entradas = datos_modelo["signature"]["inputs"]
