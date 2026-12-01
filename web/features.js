@@ -99,7 +99,46 @@
     return { pasado, futuro };
   }
 
-  const api = { ciclicas, meteo, indicesValidos, construirEntradas };
+  /** Acumulador de errores absolutos por horizonte, para modelo y persistencia. */
+  function crearAcumulador(horizonte) {
+    const ceros = () => Array(horizonte).fill(0);
+    return { modelo: ceros(), persistencia: ceros(), n: ceros(), ventanas: 0 };
+  }
+
+  /**
+   * Suma los errores de un lote. La persistencia repite el ultimo NO2 conocido (t0);
+   * los valores reales nulos se ignoran.
+   */
+  function acumularErrores(acum, indices, predicciones, no2) {
+    indices.forEach((t0, j) => {
+      acum.ventanas += 1;
+      predicciones[j].forEach((prediccion, k) => {
+        const real = no2[t0 + 1 + k];
+        if (real === null || real === undefined) return;
+        acum.modelo[k] += Math.abs(prediccion - real);
+        acum.persistencia[k] += Math.abs(no2[t0] - real);
+        acum.n[k] += 1;
+      });
+    });
+  }
+
+  /** MAE global y por horizonte; devuelve null en lo que no tiene datos. */
+  function resumirErrores(acum) {
+    const media = (suma, n) => (n === 0 ? null : suma / n);
+    const total = (v) => v.reduce((a, b) => a + b, 0);
+    const nTotal = total(acum.n);
+    return {
+      ventanas: acum.ventanas,
+      maeModelo: media(total(acum.modelo), nTotal),
+      maePersistencia: media(total(acum.persistencia), nTotal),
+      porHorizonte: acum.n.map((n, k) => ({
+        modelo: media(acum.modelo[k], n),
+        persistencia: media(acum.persistencia[k], n),
+      })),
+    };
+  }
+
+  const api = { ciclicas, meteo, indicesValidos, construirEntradas, crearAcumulador, acumularErrores, resumirErrores };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else raiz.Features = api;
 })(typeof window !== "undefined" ? window : globalThis);

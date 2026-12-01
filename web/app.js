@@ -26,20 +26,21 @@ function fmt(valor) {
   return valor === null || valor === undefined ? "s/d" : valor.toFixed(1);
 }
 
-/** Predice con el modelo y libera los tensores intermedios con tf.tidy(). */
-function predecir(entradas) {
-  const { pasado, futuro } = entradas;
+/** Predice un lote de ventanas con el modelo y libera los tensores con tf.tidy(). */
+function predecirLote(lote) {
   return tf.tidy(() => {
     const mapa = {};
     estado.modelo.inputs.forEach((entrada) => {
       const esPasado = entrada.shape[1] === estado.params.ventana_pasado;
-      mapa[entrada.name] = tf.tensor3d([esPasado ? pasado : futuro]);
+      mapa[entrada.name] = tf.tensor3d(lote.map((e) => (esPasado ? e.pasado : e.futuro)));
     });
     const salida = estado.modelo.execute(mapa);
     const tensor = Array.isArray(salida) ? salida[0] : salida;
-    return Array.from(tensor.dataSync());
+    return tensor.arraySync();
   });
 }
+
+const predecir = (entradas) => predecirLote([entradas])[0];
 
 function actualizarMomento() {
   const i = estado.validos[+$("select-momento").value];
@@ -54,6 +55,8 @@ function cargarMomentos() {
   deslizador.value = deslizador.max;
   deslizador.disabled = estado.validos.length === 0;
   $("btn-predecir").disabled = estado.validos.length === 0;
+  $("btn-evaluar").disabled = estado.validos.length === 0;
+  $("info-evaluacion").textContent = "";
   $("info-estado").textContent = estado.validos.length === 0
     ? "Esta estación no tiene 24 h consecutivas de datos en el periodo mostrado."
     : "";
@@ -109,20 +112,56 @@ async function cambiarACpu() {
   estado.modelo = await tf.loadGraphModel(RUTA_MODELO);
 }
 
+/** Ejecuta una accion y, si el backend WebGL falla, la repite en CPU. */
+async function conRespaldo(accion) {
+  try {
+    return await accion();
+  } catch (errorBackend) {
+    if (tf.getBackend() === "cpu") throw errorBackend;
+    console.warn(`Fallo en el backend ${tf.getBackend()}, se cambia a CPU:`, errorBackend);
+    await cambiarACpu();
+    return accion();
+  }
+}
+
+const TAMANO_LOTE_EVALUACION = 64;
+
+/** Calcula el MAE del modelo y de la persistencia en todas las ventanas de la estacion elegida. */
+async function evaluarPeriodo() {
+  const codigo = $("select-estacion").value;
+  const no2 = estado.datos.estaciones[codigo].no2;
+  const horizonte = estado.params.horizonte_futuro;
+  $("info-evaluacion").textContent = "Evaluando...";
+  try {
+    const acum = await conRespaldo(async () => {
+      const resultado = Features.crearAcumulador(horizonte);
+      for (let ini = 0; ini < estado.validos.length; ini += TAMANO_LOTE_EVALUACION) {
+        const indices = estado.validos.slice(ini, ini + TAMANO_LOTE_EVALUACION);
+        const lote = indices.map((i) => Features.construirEntradas(estado.datos, codigo, i, estado.params));
+        Features.acumularErrores(resultado, indices, predecirLote(lote), no2);
+        await new Promise((r) => setTimeout(r)); // deja respirar a la interfaz
+      }
+      return resultado;
+    });
+    const r = Features.resumirErrores(acum);
+    const dos = (v) => (v === null ? "s/d" : v.toFixed(1));
+    const h = r.porHorizonte;
+    $("info-evaluacion").textContent =
+      `${r.ventanas} ventanas de ${estado.datos.estaciones[codigo].nombre}: MAE modelo ${dos(r.maeModelo)} ` +
+      `frente a ${dos(r.maePersistencia)} de la persistencia (t+1 h: ${dos(h[0].modelo)} / ${dos(h[0].persistencia)}; ` +
+      `t+6 h: ${dos(h[h.length - 1].modelo)} / ${dos(h[h.length - 1].persistencia)}).`;
+  } catch (error) {
+    console.error(error);
+    $("info-evaluacion").textContent = `No se pudo evaluar: ${error.message}`;
+  }
+}
+
 async function alPredecir() {
   const codigo = $("select-estacion").value;
   const indice = estado.validos[+$("select-momento").value];
   try {
     const entradas = Features.construirEntradas(estado.datos, codigo, indice, estado.params);
-    let predicho;
-    try {
-      predicho = predecir(entradas);
-    } catch (errorBackend) {
-      if (tf.getBackend() === "cpu") throw errorBackend;
-      console.warn(`Fallo en el backend ${tf.getBackend()}, se cambia a CPU:`, errorBackend);
-      await cambiarACpu();
-      predicho = predecir(entradas);
-    }
+    const predicho = await conRespaldo(async () => predecir(entradas));
     mostrarResultado(indice, codigo, predicho);
     $("info-estado").textContent = `Backend: ${tf.getBackend()} · tensores en memoria: ${tf.memory().numTensors}`;
   } catch (error) {
@@ -155,6 +194,7 @@ async function iniciar() {
     selector.addEventListener("change", cargarMomentos);
     $("select-momento").addEventListener("input", actualizarMomento);
     $("btn-predecir").addEventListener("click", alPredecir);
+    $("btn-evaluar").addEventListener("click", evaluarPeriodo);
 
     pieDePagina(datos.meta);
     cargarMomentos();

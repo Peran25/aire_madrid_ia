@@ -121,3 +121,26 @@ def test_features_js_coinciden_con_python(indice: int, tmp_path: Path) -> None:
         ventanas.pasado[posicion][:, columnas_calendario],
         atol=1e-6,
     )
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="Node.js no esta instalado")
+def test_resumen_de_errores_js() -> None:
+    """MAE de modelo y persistencia calculado en JavaScript con un caso hecho a mano."""
+    guion = (
+        "const f=require(process.argv[1]);"
+        "const a=f.crearAcumulador(2);"
+        "const no2=[10,20,30,null,50];"
+        # t0=0: reales [20,30]; predicciones [22,27]; persistencia 10 -> errores 2,3 y 10,20
+        # t0=1: reales [30,null]; predicciones [25,99]; persistencia 20 -> error 5 y 10
+        "f.acumularErrores(a,[0,1],[[22,27],[25,99]],no2);"
+        "console.log(JSON.stringify(f.resumirErrores(a)));"
+    )
+    salida = subprocess.run(
+        ["node", "-e", guion, str(RAIZ_WEB / "features.js")], capture_output=True, text=True, check=True
+    ).stdout
+    resumen = json.loads(salida)
+
+    assert resumen["ventanas"] == 2
+    assert resumen["maeModelo"] == pytest.approx((2 + 3 + 5) / 3)
+    assert resumen["maePersistencia"] == pytest.approx((10 + 20 + 10) / 3)
+    assert resumen["porHorizonte"][1] == {"modelo": 3.0, "persistencia": 20.0}
