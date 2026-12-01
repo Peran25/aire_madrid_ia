@@ -1,0 +1,185 @@
+{
+  "cols_continuas": [
+    "no2",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "precipitation",
+    "surface_pressure",
+    "wind_speed_10m",
+    "shortwave_radiation",
+    "viento_u",
+    "viento_v"
+  ],
+  "mean": [
+    20.960011199887624,
+    17.369486011711125,
+    55.47804163955758,
+    0.05476577748861419,
+    939.9725276512686,
+    11.402683799609628,
+    228.94551073519844,
+    0.2759176489486235,
+    -2.639466720467382
+  ],
+  "scale": [
+    18.70230640682805,
+    9.415987763657837,
+    25.391995225640102,
+    0.3082076025536856,
+    6.901392204888523,
+    6.408506080338455,
+    300.7627136891956,
+    8.541984130433681,
+    9.543675393347042
+  ],
+  "cols_estacion": [
+    "est_4",
+    "est_8",
+    "est_11",
+    "est_16",
+    "est_17",
+    "est_18",
+    "est_24",
+    "est_27",
+    "est_35",
+    "est_36",
+    "est_38",
+    "est_39",
+    "est_40",
+    "est_47",
+    "est_48",
+    "est_49",
+    "est_50",
+    "est_54",
+    "est_55",
+    "est_56",
+    "est_57",
+    "est_58",
+    "est_59",
+    "est_60"
+  ],
+  "estaciones_info": [
+    {
+      "col": "est_4",
+      "codigo": "4",
+      "nombre": "Plaza de España"
+    },
+    {
+      "col": "est_8",
+      "codigo": "8",
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "col": "est_11",
+      "codigo": "11",
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "col": "est_16",
+      "codigo": "16",
+      "nombre": "Arturo Soria"
+    },
+    {
+      "col": "est_17",
+      "codigo": "17",
+      "nombre": "Villaverde"
+    },
+    {
+      "col": "est_18",
+      "codigo": "18",
+      "nombre": "Farolillo"
+    },
+    {
+      "col": "est_24",
+      "codigo": "24",
+      "nombre": "Casa de Campo"
+    },
+    {
+      "col": "est_27",
+      "codigo": "27",
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "col": "est_35",
+      "codigo": "35",
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "col": "est_36",
+      "codigo": "36",
+      "nombre": "Moratalaz"
+    },
+    {
+      "col": "est_38",
+      "codigo": "38",
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "col": "est_39",
+      "codigo": "39",
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "col": "est_40",
+      "codigo": "40",
+      "nombre": "Vallecas"
+    },
+    {
+      "col": "est_47",
+      "codigo": "47",
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "col": "est_48",
+      "codigo": "48",
+      "nombre": "Castellana"
+    },
+    {
+      "col": "est_49",
+      "codigo": "49",
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "col": "est_50",
+      "codigo": "50",
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "col": "est_54",
+      "codigo": "54",
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "col": "est_55",
+      "codigo": "55",
+      "nombre": "Urb. Embajada"
+    },
+    {
+      "col": "est_56",
+      "codigo": "56",
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "col": "est_57",
+      "codigo": "57",
+      "nombre": "Sanchinarro"
+    },
+    {
+      "col": "est_58",
+      "codigo": "58",
+      "nombre": "El Pardo"
+    },
+    {
+      "col": "est_59",
+      "codigo": "59",
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "col": "est_60",
+      "codigo": "60",
+      "nombre": "Tres Olivos"
+    }
+  ],
+  "ventana_pasado": 24,
+  "horizonte_futuro": 6
+}

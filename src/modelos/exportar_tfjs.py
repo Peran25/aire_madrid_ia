@@ -1,3 +1,4 @@
+import shutil
 import sys
 import types
 from pathlib import Path
@@ -10,11 +11,11 @@ for mod in ("tensorflow_decision_forests", "tensorflowjs.converters.jax_conversi
 sys.modules["tensorflowjs.converters.jax_conversion"].convert_jax = None
 
 import tf_keras
-import tensorflowjs as tfjs
+from tensorflowjs.converters import converter
 
 
 def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
-    """Reconstruye el grafo funcional de Keras 3 en tf_keras leyendo su config."""
+    """Reconstruye el grafo funcional exacto de Keras 3 en tf_keras (reset_after=True)."""
     config = modelo_k3.get_config()
     tensores = {}
 
@@ -30,7 +31,6 @@ def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
             )
             continue
 
-        # Resolver tensores de entrada desde inbound_nodes de Keras 3
         inbound = capa_cfg["inbound_nodes"][0]["args"][0]
         if isinstance(inbound, list):
             x_in = [tensores[item["config"]["keras_history"][0]] for item in inbound]
@@ -91,30 +91,46 @@ def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
 
 def exportar():
     ruta_keras = Path("models/mejor_gru_no2_v2.keras")
+    ruta_saved = Path("saved_model/gru_no2_v2_tf")
     ruta_salida = Path("web/modelo_tfjs")
-    ruta_salida.mkdir(parents=True, exist_ok=True)
 
     print("1. Cargando modelo entrenado desde Keras 3...")
     modelo_k3 = tf.keras.models.load_model(ruta_keras)
 
-    print("2. Reconstruyendo arquitectura en tf_keras y transfiriendo pesos...")
-    modelo_tfjs = clonar_arquitectura_a_tf_keras(modelo_k3)
-    modelo_tfjs.set_weights(modelo_k3.get_weights())
+    print("2. Reconstruyendo arquitectura exacta en tf_keras y transfiriendo pesos...")
+    modelo_tf = clonar_arquitectura_a_tf_keras(modelo_k3)
+    modelo_tf.set_weights(modelo_k3.get_weights())
 
-    # Verificación numérica de equivalencia exacta
     rng = np.random.default_rng(42)
     x_p_test = rng.standard_normal((4, 24, 40)).astype(np.float32)
     x_f_test = rng.standard_normal((4, 6, 15)).astype(np.float32)
     diff_max = np.max(np.abs(
         modelo_k3.predict([x_p_test, x_f_test], verbose=0)
-        - modelo_tfjs.predict([x_p_test, x_f_test], verbose=0)
+        - modelo_tf.predict([x_p_test, x_f_test], verbose=0)
     ))
-    print(f"3. Diferencia máxima de predicción Keras 3 vs TF.js: {diff_max:.2e}")
+    print(f"3. Diferencia máxima Keras 3 vs tf_keras: {diff_max:.2e}")
     assert diff_max < 1e-4, f"Discrepancia numérica tras transferir pesos: {diff_max}"
 
-    print(f"4. Exportando a {ruta_salida}/ ...")
-    tfjs.converters.save_keras_model(modelo_tfjs, str(ruta_salida))
-    print("Exportación completada con éxito.")
+    if ruta_saved.exists():
+        shutil.rmtree(ruta_saved)
+    ruta_saved.mkdir(parents=True, exist_ok=True)
+    tf.saved_model.save(modelo_tf, str(ruta_saved))
+
+    for item in ruta_salida.glob("group1-shard*"):
+        item.unlink()
+    if (ruta_salida / "model.json").exists():
+        (ruta_salida / "model.json").unlink()
+
+    print(f"4. Convirtiendo SavedModel a TensorFlow.js GraphModel en {ruta_salida}/ ...")
+    sys.argv = [
+        "tensorflowjs_converter",
+        "--input_format=tf_saved_model",
+        "--output_format=tfjs_graph_model",
+        str(ruta_saved),
+        str(ruta_salida),
+    ]
+    converter.pip_main()
+    print("Exportación GraphModel completada con éxito.")
 
 
 if __name__ == "__main__":
