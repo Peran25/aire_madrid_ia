@@ -1,0 +1,58 @@
+import json
+from pathlib import Path
+import numpy as np
+import pytest
+import tensorflow as tf
+
+
+def test_clonar_arquitectura_gru_v2() -> None:
+    pytest.importorskip("tf_keras")
+    from src.modelos.exportar_tfjs import clonar_arquitectura_a_tf_keras
+
+    inp_pasado = tf.keras.Input(shape=(24, 40), name="input_pasado")
+    inp_futuro = tf.keras.Input(shape=(6, 15), name="input_futuro")
+
+    x1 = tf.keras.layers.GRU(16, return_sequences=True, name="gru_1")(inp_pasado)
+    x1 = tf.keras.layers.LayerNormalization(name="ln_1")(x1)
+    x1 = tf.keras.layers.Dropout(0.1, name="drop_1")(x1)
+    x1 = tf.keras.layers.GRU(8, name="gru_2")(x1)
+
+    x2 = tf.keras.layers.Flatten(name="flat_futuro")(inp_futuro)
+    x2 = tf.keras.layers.Dense(8, activation="relu", name="dense_futuro")(x2)
+
+    concat = tf.keras.layers.Concatenate(name="concat")([x1, x2])
+    salida = tf.keras.layers.Dense(6, name="salida_no2")(concat)
+
+    modelo_k3 = tf.keras.Model(inputs=[inp_pasado, inp_futuro], outputs=salida, name="test_gru")
+    modelo_tf = clonar_arquitectura_a_tf_keras(modelo_k3)
+    modelo_tf.set_weights(modelo_k3.get_weights())
+
+    rng = np.random.default_rng(123)
+    xp = rng.standard_normal((2, 24, 40)).astype(np.float32)
+    xf = rng.standard_normal((2, 6, 15)).astype(np.float32)
+
+    diff = float(np.max(np.abs(
+        modelo_k3.predict([xp, xf], verbose=0) - modelo_tf.predict([xp, xf], verbose=0)
+    )))
+    assert diff < 1e-5
+
+
+def test_artefactos_web_tfjs_existen_y_son_validos() -> None:
+    ruta_web = Path("web/modelo_tfjs")
+    model_json = ruta_web / "model.json"
+    scaler_json = ruta_web / "scaler_params.json"
+    shard_bin = ruta_web / "group1-shard1of1.bin"
+
+    assert model_json.exists(), "Falta web/modelo_tfjs/model.json"
+    assert scaler_json.exists(), "Falta web/modelo_tfjs/scaler_params.json"
+    assert shard_bin.exists(), "Falta web/modelo_tfjs/group1-shard1of1.bin"
+
+    datos_modelo = json.loads(model_json.read_text(encoding="utf-8"))
+    assert datos_modelo["format"] == "graph-model"
+
+    datos_scaler = json.loads(scaler_json.read_text(encoding="utf-8"))
+    assert isinstance(datos_scaler, dict) and len(datos_scaler) > 0
+    assert any(
+        isinstance(v, list) and len(v) in (24, 40)
+        for v in datos_scaler.values()
+    )
