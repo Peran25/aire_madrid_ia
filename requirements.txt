@@ -1,22 +1,24 @@
+# Versiones con las que se desarrollo y probo el proyecto (Python 3.11).
 # Datos
-numpy
-pandas
-pyarrow
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
 # Ingesta y validacion
-httpx
-tenacity
-pydantic>=2
-python-dotenv
-# Deep Learning (Keras 3)
-tensorflow>=2.16
-scikit-learn
-matplotlib
+httpx==0.29.0
+tenacity==9.2.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+# Deep Learning: Keras 3 entrena; tf_keras solo se usa al exportar a TF.js
+tensorflow==2.21.0
+keras==3.15.1
+tf_keras==2.21.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
 # Calidad
-pytest
-pytest-cov
-pytest-asyncio
-mypy
+pytest==9.2.0
+pytest-cov==7.1.0
+pytest-asyncio==1.5.0
+mypy==2.4.1
 pandas-stubs
-# Conversion a TF.js: instalar aparte y probar el PRIMER dia
-# (puede chocar con las dependencias de TensorFlow; ver README)
-# tensorflowjs
+# Conversion a TensorFlow.js: NO se instala desde este archivo.
+# Sus dependencias chocan con TensorFlow; ver la seccion "Instalacion" del README.

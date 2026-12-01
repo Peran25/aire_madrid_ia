@@ -1,18 +1,32 @@
-import shutil
-import sys
-import types
-from pathlib import Path
-from typing import Any
-import numpy as np
-import tensorflow as tf
+"""Exporta el modelo entrenado a TensorFlow.js (GraphModel) para la web.
+
+Uso:
+    python -m src.modelos.exportar_tfjs
+"""
+import os
+
+# oneDNN reescribe la LayerNorm en una operacion propia (_MklLayerNorm) que
+# TensorFlow.js no soporta. Debe fijarse antes de importar tensorflow.
+os.environ["TF_ENABLE_ONEDNN_OPTS"] = "0"
+
+import shutil  # noqa: E402
+import sys  # noqa: E402
+import types  # noqa: E402
+from pathlib import Path  # noqa: E402
+from typing import Any  # noqa: E402
+
+import numpy as np  # noqa: E402
+import tensorflow as tf  # noqa: E402
 
 # Evitar errores de importación de paquetes opcionales de TFJS en Windows
 for mod in ("tensorflow_decision_forests", "tensorflowjs.converters.jax_conversion"):
     sys.modules.setdefault(mod, types.ModuleType(mod))
 setattr(sys.modules["tensorflowjs.converters.jax_conversion"], "convert_jax", None)
 
-import tf_keras  # type: ignore[import-untyped]
-from tensorflowjs.converters import converter  # type: ignore[import-untyped]
+import tf_keras  # type: ignore[import-untyped]  # noqa: E402
+from tensorflowjs.converters import converter  # type: ignore[import-untyped]  # noqa: E402
+
+from src import config  # noqa: E402
 
 
 def clonar_arquitectura_a_tf_keras(modelo_k3: Any) -> Any:
@@ -47,6 +61,8 @@ def clonar_arquitectura_a_tf_keras(modelo_k3: Any) -> Any:
                 dropout=cfg.get("dropout", 0.0),
                 recurrent_dropout=cfg.get("recurrent_dropout", 0.0),
                 reset_after=cfg.get("reset_after", True),
+                # Sin bucles en el grafo: TF.js puede usar execute() dentro de tf.tidy()
+                unroll=True,
                 name=nombre,
             )
         elif clase == "Dropout":
@@ -87,7 +103,41 @@ def clonar_arquitectura_a_tf_keras(modelo_k3: Any) -> Any:
 
     entradas = _resolver_capas(config["input_layers"])
     salidas = _resolver_capas(config["output_layers"])
-    return tf_keras.Model(inputs=entradas, outputs=salidas, name=config["name"])
+    modelo = tf_keras.Model(inputs=entradas, outputs=salidas, name=config["name"])
+    desactivar_layernorm_fusionada(modelo)
+    return modelo
+
+
+def desactivar_layernorm_fusionada(modelo: Any) -> None:
+    """Obliga a ``LayerNormalization`` a usar la version sin fusionar.
+
+    Con epsilon >= 1.001e-5, tf_keras usa ``FusedBatchNormV3`` calculando media y
+    varianza dentro de la operacion. TensorFlow.js necesita recibirlas ya
+    calculadas, y con las constantes vacias del convertidor devuelve NaN. La
+    version sin fusionar (``moments`` + ``rsqrt``) es matematicamente la misma.
+
+    Args:
+        modelo: Modelo de tf_keras que se va a exportar; se modifica en el sitio.
+    """
+    for capa in modelo.layers:
+        if isinstance(capa, tf_keras.layers.LayerNormalization):
+            capa._fused = False
+
+
+def transferir_pesos(origen: Any, destino: Any) -> None:
+    """Copia los pesos capa a capa.
+
+    Keras 3 y tf_keras pueden ordenar de forma distinta la lista global de pesos
+    cuando hay capas con pesos no entrenables, como BatchNormalization.
+
+    Args:
+        origen: Modelo de Keras 3.
+        destino: Copia en tf_keras con los mismos nombres de capa.
+    """
+    for capa in origen.layers:
+        copia = destino.get_layer(capa.name)
+        if copia.weights:
+            copia.set_weights(capa.get_weights())
 
 
 def exportar() -> None:
@@ -100,11 +150,13 @@ def exportar() -> None:
 
     print("2. Reconstruyendo arquitectura exacta en tf_keras y transfiriendo pesos...")
     modelo_tf = clonar_arquitectura_a_tf_keras(modelo_k3)
-    modelo_tf.set_weights(modelo_k3.get_weights())
+    transferir_pesos(modelo_k3, modelo_tf)
 
     rng = np.random.default_rng(42)
-    x_p_test = rng.standard_normal((4, 24, 40)).astype(np.float32)
-    x_f_test = rng.standard_normal((4, 6, 15)).astype(np.float32)
+    x_p_test, x_f_test = (
+        rng.standard_normal((4, *entrada.shape[1:])).astype(np.float32)
+        for entrada in modelo_k3.inputs
+    )
     diff_max = float(np.max(np.abs(
         modelo_k3.predict([x_p_test, x_f_test], verbose=0)
         - modelo_tf.predict([x_p_test, x_f_test], verbose=0)
@@ -131,6 +183,8 @@ def exportar() -> None:
         str(ruta_salida),
     ]
     converter.pip_main()
+    # El escalador debe publicarse junto al modelo entrenado con el
+    shutil.copy(config.RUTA_ESCALADOR, ruta_salida / "scaler_params.json")
     print("Exportación GraphModel completada con éxito.")
 
 

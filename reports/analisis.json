@@ -1,0 +1,4457 @@
+{
+  "pca_meteorologia": {
+    "variables": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "precipitation",
+      "surface_pressure",
+      "wind_speed_10m",
+      "shortwave_radiation"
+    ],
+    "varianza_explicada": [
+      0.3881,
+      0.2433,
+      0.1505,
+      0.1004,
+      0.0911,
+      0.0265
+    ],
+    "primeras_componentes": [
+      [
+        0.5839,
+        -0.6053,
+        -0.1607,
+        0.1456,
+        0.0008,
+        0.4956
+      ],
+      [
+        0.1416,
+        -0.0642,
+        0.3823,
+        -0.6492,
+        0.6352,
+        0.0685
+      ]
+    ]
+  },
+  "maxima_media_24h_red": 77.16374341238473,
+  "por_estacion_y_hora": [
+    {
+      "ESTACION": 4,
+      "hora": 0,
+      "no2_medio": 32.17,
+      "no2_maximo": 127.0,
+      "mediciones": 1679,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 1,
+      "no2_medio": 29.29,
+      "no2_maximo": 109.0,
+      "mediciones": 1679,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 2,
+      "no2_medio": 26.43,
+      "no2_maximo": 93.0,
+      "mediciones": 1679,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 3,
+      "no2_medio": 22.43,
+      "no2_maximo": 80.0,
+      "mediciones": 1679,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 4,
+      "no2_medio": 19.3,
+      "no2_maximo": 74.0,
+      "mediciones": 1679,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 5,
+      "no2_medio": 16.82,
+      "no2_maximo": 66.0,
+      "mediciones": 1678,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 6,
+      "no2_medio": 16.01,
+      "no2_maximo": 61.0,
+      "mediciones": 1678,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 7,
+      "no2_medio": 18.85,
+      "no2_maximo": 56.0,
+      "mediciones": 1678,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 8,
+      "no2_medio": 26.82,
+      "no2_maximo": 79.0,
+      "mediciones": 1673,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 9,
+      "no2_medio": 32.19,
+      "no2_maximo": 93.0,
+      "mediciones": 1662,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 10,
+      "no2_medio": 31.75,
+      "no2_maximo": 101.0,
+      "mediciones": 1652,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 11,
+      "no2_medio": 29.22,
+      "no2_maximo": 93.0,
+      "mediciones": 1650,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 12,
+      "no2_medio": 26.78,
+      "no2_maximo": 98.0,
+      "mediciones": 1652,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 13,
+      "no2_medio": 24.29,
+      "no2_maximo": 93.0,
+      "mediciones": 1658,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 14,
+      "no2_medio": 21.47,
+      "no2_maximo": 95.0,
+      "mediciones": 1669,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 15,
+      "no2_medio": 18.82,
+      "no2_maximo": 92.0,
+      "mediciones": 1672,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 16,
+      "no2_medio": 17.14,
+      "no2_maximo": 94.0,
+      "mediciones": 1674,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 17,
+      "no2_medio": 16.68,
+      "no2_maximo": 106.0,
+      "mediciones": 1676,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 18,
+      "no2_medio": 18.85,
+      "no2_maximo": 97.0,
+      "mediciones": 1677,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 19,
+      "no2_medio": 22.67,
+      "no2_maximo": 147.0,
+      "mediciones": 1677,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 20,
+      "no2_medio": 27.73,
+      "no2_maximo": 155.0,
+      "mediciones": 1678,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 21,
+      "no2_medio": 32.3,
+      "no2_maximo": 156.0,
+      "mediciones": 1678,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 22,
+      "no2_medio": 35.24,
+      "no2_maximo": 141.0,
+      "mediciones": 1678,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 4,
+      "hora": 23,
+      "no2_medio": 34.22,
+      "no2_maximo": 130.0,
+      "mediciones": 1678,
+      "nombre": "Plaza de España"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 0,
+      "no2_medio": 37.17,
+      "no2_maximo": 184.0,
+      "mediciones": 1764,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 1,
+      "no2_medio": 33.78,
+      "no2_maximo": 154.0,
+      "mediciones": 1764,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 2,
+      "no2_medio": 28.48,
+      "no2_maximo": 137.0,
+      "mediciones": 1764,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 3,
+      "no2_medio": 23.31,
+      "no2_maximo": 104.0,
+      "mediciones": 1764,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 4,
+      "no2_medio": 19.77,
+      "no2_maximo": 99.0,
+      "mediciones": 1764,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 5,
+      "no2_medio": 17.23,
+      "no2_maximo": 88.0,
+      "mediciones": 1763,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 6,
+      "no2_medio": 16.7,
+      "no2_maximo": 83.0,
+      "mediciones": 1763,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 7,
+      "no2_medio": 20.88,
+      "no2_maximo": 84.0,
+      "mediciones": 1762,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 8,
+      "no2_medio": 32.11,
+      "no2_maximo": 86.0,
+      "mediciones": 1758,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 9,
+      "no2_medio": 38.28,
+      "no2_maximo": 96.0,
+      "mediciones": 1748,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 10,
+      "no2_medio": 36.34,
+      "no2_maximo": 100.0,
+      "mediciones": 1718,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 11,
+      "no2_medio": 32.16,
+      "no2_maximo": 110.0,
+      "mediciones": 1707,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 12,
+      "no2_medio": 28.38,
+      "no2_maximo": 94.0,
+      "mediciones": 1705,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 13,
+      "no2_medio": 25.74,
+      "no2_maximo": 108.0,
+      "mediciones": 1708,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 14,
+      "no2_medio": 23.46,
+      "no2_maximo": 93.0,
+      "mediciones": 1724,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 15,
+      "no2_medio": 22.03,
+      "no2_maximo": 94.0,
+      "mediciones": 1739,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 16,
+      "no2_medio": 20.44,
+      "no2_maximo": 92.0,
+      "mediciones": 1752,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 17,
+      "no2_medio": 20.94,
+      "no2_maximo": 98.0,
+      "mediciones": 1757,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 18,
+      "no2_medio": 24.66,
+      "no2_maximo": 103.0,
+      "mediciones": 1759,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 19,
+      "no2_medio": 29.11,
+      "no2_maximo": 123.0,
+      "mediciones": 1760,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 20,
+      "no2_medio": 33.52,
+      "no2_maximo": 142.0,
+      "mediciones": 1762,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 21,
+      "no2_medio": 38.2,
+      "no2_maximo": 161.0,
+      "mediciones": 1763,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 22,
+      "no2_medio": 40.93,
+      "no2_maximo": 177.0,
+      "mediciones": 1763,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 8,
+      "hora": 23,
+      "no2_medio": 39.67,
+      "no2_maximo": 191.0,
+      "mediciones": 1764,
+      "nombre": "Escuelas Aguirre"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 0,
+      "no2_medio": 33.77,
+      "no2_maximo": 147.0,
+      "mediciones": 1707,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 1,
+      "no2_medio": 28.32,
+      "no2_maximo": 154.0,
+      "mediciones": 1708,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 2,
+      "no2_medio": 22.96,
+      "no2_maximo": 121.0,
+      "mediciones": 1708,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 3,
+      "no2_medio": 18.03,
+      "no2_maximo": 107.0,
+      "mediciones": 1708,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 4,
+      "no2_medio": 14.85,
+      "no2_maximo": 107.0,
+      "mediciones": 1708,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 5,
+      "no2_medio": 13.04,
+      "no2_maximo": 89.0,
+      "mediciones": 1708,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 6,
+      "no2_medio": 12.9,
+      "no2_maximo": 83.0,
+      "mediciones": 1706,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 7,
+      "no2_medio": 17.9,
+      "no2_maximo": 88.0,
+      "mediciones": 1706,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 8,
+      "no2_medio": 28.86,
+      "no2_maximo": 102.0,
+      "mediciones": 1704,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 9,
+      "no2_medio": 35.29,
+      "no2_maximo": 124.0,
+      "mediciones": 1695,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 10,
+      "no2_medio": 32.57,
+      "no2_maximo": 157.0,
+      "mediciones": 1690,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 11,
+      "no2_medio": 29.06,
+      "no2_maximo": 107.0,
+      "mediciones": 1689,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 12,
+      "no2_medio": 27.9,
+      "no2_maximo": 92.0,
+      "mediciones": 1685,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 13,
+      "no2_medio": 27.31,
+      "no2_maximo": 99.0,
+      "mediciones": 1686,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 14,
+      "no2_medio": 26.37,
+      "no2_maximo": 100.0,
+      "mediciones": 1688,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 15,
+      "no2_medio": 24.91,
+      "no2_maximo": 107.0,
+      "mediciones": 1692,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 16,
+      "no2_medio": 22.46,
+      "no2_maximo": 101.0,
+      "mediciones": 1696,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 17,
+      "no2_medio": 22.79,
+      "no2_maximo": 105.0,
+      "mediciones": 1701,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 18,
+      "no2_medio": 25.69,
+      "no2_maximo": 109.0,
+      "mediciones": 1704,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 19,
+      "no2_medio": 30.07,
+      "no2_maximo": 152.0,
+      "mediciones": 1706,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 20,
+      "no2_medio": 34.42,
+      "no2_maximo": 202.0,
+      "mediciones": 1706,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 21,
+      "no2_medio": 38.32,
+      "no2_maximo": 187.0,
+      "mediciones": 1707,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 22,
+      "no2_medio": 40.94,
+      "no2_maximo": 170.0,
+      "mediciones": 1707,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 11,
+      "hora": 23,
+      "no2_medio": 37.87,
+      "no2_maximo": 164.0,
+      "mediciones": 1707,
+      "nombre": "Avda. Ramón y Cajal"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 0,
+      "no2_medio": 30.89,
+      "no2_maximo": 139.0,
+      "mediciones": 1663,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 1,
+      "no2_medio": 26.63,
+      "no2_maximo": 114.0,
+      "mediciones": 1664,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 2,
+      "no2_medio": 23.39,
+      "no2_maximo": 126.0,
+      "mediciones": 1664,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 3,
+      "no2_medio": 19.09,
+      "no2_maximo": 118.0,
+      "mediciones": 1664,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 4,
+      "no2_medio": 16.18,
+      "no2_maximo": 100.0,
+      "mediciones": 1664,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 5,
+      "no2_medio": 14.79,
+      "no2_maximo": 80.0,
+      "mediciones": 1664,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 6,
+      "no2_medio": 15.0,
+      "no2_maximo": 79.0,
+      "mediciones": 1664,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 7,
+      "no2_medio": 19.61,
+      "no2_maximo": 78.0,
+      "mediciones": 1664,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 8,
+      "no2_medio": 30.46,
+      "no2_maximo": 86.0,
+      "mediciones": 1660,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 9,
+      "no2_medio": 34.97,
+      "no2_maximo": 106.0,
+      "mediciones": 1656,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 10,
+      "no2_medio": 31.76,
+      "no2_maximo": 115.0,
+      "mediciones": 1650,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 11,
+      "no2_medio": 26.35,
+      "no2_maximo": 94.0,
+      "mediciones": 1650,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 12,
+      "no2_medio": 22.57,
+      "no2_maximo": 92.0,
+      "mediciones": 1646,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 13,
+      "no2_medio": 20.14,
+      "no2_maximo": 94.0,
+      "mediciones": 1647,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 14,
+      "no2_medio": 18.27,
+      "no2_maximo": 109.0,
+      "mediciones": 1652,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 15,
+      "no2_medio": 17.09,
+      "no2_maximo": 97.0,
+      "mediciones": 1655,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 16,
+      "no2_medio": 16.65,
+      "no2_maximo": 99.0,
+      "mediciones": 1659,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 17,
+      "no2_medio": 17.27,
+      "no2_maximo": 94.0,
+      "mediciones": 1660,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 18,
+      "no2_medio": 19.61,
+      "no2_maximo": 105.0,
+      "mediciones": 1661,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 19,
+      "no2_medio": 24.37,
+      "no2_maximo": 122.0,
+      "mediciones": 1661,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 20,
+      "no2_medio": 29.2,
+      "no2_maximo": 154.0,
+      "mediciones": 1661,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 21,
+      "no2_medio": 33.26,
+      "no2_maximo": 177.0,
+      "mediciones": 1661,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 22,
+      "no2_medio": 35.69,
+      "no2_maximo": 171.0,
+      "mediciones": 1662,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 16,
+      "hora": 23,
+      "no2_medio": 34.7,
+      "no2_maximo": 158.0,
+      "mediciones": 1662,
+      "nombre": "Arturo Soria"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 0,
+      "no2_medio": 44.09,
+      "no2_maximo": 153.0,
+      "mediciones": 1760,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 1,
+      "no2_medio": 39.29,
+      "no2_maximo": 149.0,
+      "mediciones": 1759,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 2,
+      "no2_medio": 33.88,
+      "no2_maximo": 125.0,
+      "mediciones": 1759,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 3,
+      "no2_medio": 29.2,
+      "no2_maximo": 105.0,
+      "mediciones": 1760,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 4,
+      "no2_medio": 26.0,
+      "no2_maximo": 101.0,
+      "mediciones": 1758,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 5,
+      "no2_medio": 24.38,
+      "no2_maximo": 99.0,
+      "mediciones": 1758,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 6,
+      "no2_medio": 25.07,
+      "no2_maximo": 98.0,
+      "mediciones": 1757,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 7,
+      "no2_medio": 31.65,
+      "no2_maximo": 105.0,
+      "mediciones": 1756,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 8,
+      "no2_medio": 40.29,
+      "no2_maximo": 113.0,
+      "mediciones": 1752,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 9,
+      "no2_medio": 43.26,
+      "no2_maximo": 142.0,
+      "mediciones": 1749,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 10,
+      "no2_medio": 38.9,
+      "no2_maximo": 162.0,
+      "mediciones": 1742,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 11,
+      "no2_medio": 31.15,
+      "no2_maximo": 138.0,
+      "mediciones": 1740,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 12,
+      "no2_medio": 24.59,
+      "no2_maximo": 120.0,
+      "mediciones": 1739,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 13,
+      "no2_medio": 20.49,
+      "no2_maximo": 107.0,
+      "mediciones": 1741,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 14,
+      "no2_medio": 17.93,
+      "no2_maximo": 93.0,
+      "mediciones": 1747,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 15,
+      "no2_medio": 16.33,
+      "no2_maximo": 93.0,
+      "mediciones": 1754,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 16,
+      "no2_medio": 15.39,
+      "no2_maximo": 96.0,
+      "mediciones": 1756,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 17,
+      "no2_medio": 16.14,
+      "no2_maximo": 96.0,
+      "mediciones": 1760,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 18,
+      "no2_medio": 19.9,
+      "no2_maximo": 117.0,
+      "mediciones": 1761,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 19,
+      "no2_medio": 27.37,
+      "no2_maximo": 165.0,
+      "mediciones": 1761,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 20,
+      "no2_medio": 35.12,
+      "no2_maximo": 196.0,
+      "mediciones": 1760,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 21,
+      "no2_medio": 41.53,
+      "no2_maximo": 185.0,
+      "mediciones": 1761,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 22,
+      "no2_medio": 47.1,
+      "no2_maximo": 172.0,
+      "mediciones": 1761,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 17,
+      "hora": 23,
+      "no2_medio": 48.32,
+      "no2_maximo": 152.0,
+      "mediciones": 1761,
+      "nombre": "Villaverde"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 0,
+      "no2_medio": 33.53,
+      "no2_maximo": 115.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 1,
+      "no2_medio": 29.13,
+      "no2_maximo": 96.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 2,
+      "no2_medio": 25.02,
+      "no2_maximo": 93.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 3,
+      "no2_medio": 21.44,
+      "no2_maximo": 90.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 4,
+      "no2_medio": 18.78,
+      "no2_maximo": 77.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 5,
+      "no2_medio": 16.77,
+      "no2_maximo": 62.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 6,
+      "no2_medio": 16.54,
+      "no2_maximo": 67.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 7,
+      "no2_medio": 20.62,
+      "no2_maximo": 60.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 8,
+      "no2_medio": 29.14,
+      "no2_maximo": 80.0,
+      "mediciones": 1760,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 9,
+      "no2_medio": 34.14,
+      "no2_maximo": 97.0,
+      "mediciones": 1751,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 10,
+      "no2_medio": 32.83,
+      "no2_maximo": 95.0,
+      "mediciones": 1721,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 11,
+      "no2_medio": 28.86,
+      "no2_maximo": 91.0,
+      "mediciones": 1716,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 12,
+      "no2_medio": 25.15,
+      "no2_maximo": 118.0,
+      "mediciones": 1711,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 13,
+      "no2_medio": 21.9,
+      "no2_maximo": 106.0,
+      "mediciones": 1715,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 14,
+      "no2_medio": 19.24,
+      "no2_maximo": 95.0,
+      "mediciones": 1727,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 15,
+      "no2_medio": 17.09,
+      "no2_maximo": 98.0,
+      "mediciones": 1742,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 16,
+      "no2_medio": 15.84,
+      "no2_maximo": 96.0,
+      "mediciones": 1756,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 17,
+      "no2_medio": 16.09,
+      "no2_maximo": 98.0,
+      "mediciones": 1758,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 18,
+      "no2_medio": 18.77,
+      "no2_maximo": 103.0,
+      "mediciones": 1759,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 19,
+      "no2_medio": 24.27,
+      "no2_maximo": 119.0,
+      "mediciones": 1760,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 20,
+      "no2_medio": 30.65,
+      "no2_maximo": 172.0,
+      "mediciones": 1761,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 21,
+      "no2_medio": 35.39,
+      "no2_maximo": 149.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 22,
+      "no2_medio": 38.06,
+      "no2_maximo": 127.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 18,
+      "hora": 23,
+      "no2_medio": 37.7,
+      "no2_maximo": 122.0,
+      "mediciones": 1762,
+      "nombre": "Farolillo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 0,
+      "no2_medio": 19.83,
+      "no2_maximo": 92.0,
+      "mediciones": 1733,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 1,
+      "no2_medio": 18.44,
+      "no2_maximo": 98.0,
+      "mediciones": 1731,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 2,
+      "no2_medio": 16.46,
+      "no2_maximo": 82.0,
+      "mediciones": 1731,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 3,
+      "no2_medio": 14.61,
+      "no2_maximo": 73.0,
+      "mediciones": 1729,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 4,
+      "no2_medio": 13.03,
+      "no2_maximo": 73.0,
+      "mediciones": 1729,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 5,
+      "no2_medio": 11.5,
+      "no2_maximo": 65.0,
+      "mediciones": 1728,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 6,
+      "no2_medio": 10.55,
+      "no2_maximo": 59.0,
+      "mediciones": 1726,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 7,
+      "no2_medio": 10.76,
+      "no2_maximo": 64.0,
+      "mediciones": 1725,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 8,
+      "no2_medio": 13.99,
+      "no2_maximo": 56.0,
+      "mediciones": 1720,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 9,
+      "no2_medio": 18.34,
+      "no2_maximo": 71.0,
+      "mediciones": 1710,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 10,
+      "no2_medio": 19.6,
+      "no2_maximo": 91.0,
+      "mediciones": 1699,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 11,
+      "no2_medio": 19.65,
+      "no2_maximo": 90.0,
+      "mediciones": 1700,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 12,
+      "no2_medio": 18.87,
+      "no2_maximo": 105.0,
+      "mediciones": 1699,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 13,
+      "no2_medio": 16.61,
+      "no2_maximo": 125.0,
+      "mediciones": 1704,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 14,
+      "no2_medio": 13.91,
+      "no2_maximo": 111.0,
+      "mediciones": 1713,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 15,
+      "no2_medio": 11.44,
+      "no2_maximo": 117.0,
+      "mediciones": 1719,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 16,
+      "no2_medio": 9.71,
+      "no2_maximo": 120.0,
+      "mediciones": 1729,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 17,
+      "no2_medio": 8.94,
+      "no2_maximo": 84.0,
+      "mediciones": 1733,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 18,
+      "no2_medio": 9.24,
+      "no2_maximo": 84.0,
+      "mediciones": 1733,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 19,
+      "no2_medio": 10.98,
+      "no2_maximo": 88.0,
+      "mediciones": 1734,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 20,
+      "no2_medio": 13.82,
+      "no2_maximo": 100.0,
+      "mediciones": 1733,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 21,
+      "no2_medio": 16.93,
+      "no2_maximo": 99.0,
+      "mediciones": 1732,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 22,
+      "no2_medio": 19.41,
+      "no2_maximo": 94.0,
+      "mediciones": 1732,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 24,
+      "hora": 23,
+      "no2_medio": 20.42,
+      "no2_maximo": 87.0,
+      "mediciones": 1733,
+      "nombre": "Casa de Campo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 0,
+      "no2_medio": 38.87,
+      "no2_maximo": 135.0,
+      "mediciones": 1763,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 1,
+      "no2_medio": 38.48,
+      "no2_maximo": 154.0,
+      "mediciones": 1762,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 2,
+      "no2_medio": 29.92,
+      "no2_maximo": 126.0,
+      "mediciones": 1761,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 3,
+      "no2_medio": 25.02,
+      "no2_maximo": 111.0,
+      "mediciones": 1762,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 4,
+      "no2_medio": 21.05,
+      "no2_maximo": 83.0,
+      "mediciones": 1763,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 5,
+      "no2_medio": 22.36,
+      "no2_maximo": 81.0,
+      "mediciones": 1763,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 6,
+      "no2_medio": 25.56,
+      "no2_maximo": 82.0,
+      "mediciones": 1764,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 7,
+      "no2_medio": 35.9,
+      "no2_maximo": 91.0,
+      "mediciones": 1763,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 8,
+      "no2_medio": 47.05,
+      "no2_maximo": 105.0,
+      "mediciones": 1761,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 9,
+      "no2_medio": 46.07,
+      "no2_maximo": 116.0,
+      "mediciones": 1757,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 10,
+      "no2_medio": 39.5,
+      "no2_maximo": 129.0,
+      "mediciones": 1747,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 11,
+      "no2_medio": 32.48,
+      "no2_maximo": 113.0,
+      "mediciones": 1742,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 12,
+      "no2_medio": 27.18,
+      "no2_maximo": 98.0,
+      "mediciones": 1739,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 13,
+      "no2_medio": 23.63,
+      "no2_maximo": 101.0,
+      "mediciones": 1738,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 14,
+      "no2_medio": 20.39,
+      "no2_maximo": 115.0,
+      "mediciones": 1743,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 15,
+      "no2_medio": 17.01,
+      "no2_maximo": 123.0,
+      "mediciones": 1749,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 16,
+      "no2_medio": 16.35,
+      "no2_maximo": 114.0,
+      "mediciones": 1758,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 17,
+      "no2_medio": 17.18,
+      "no2_maximo": 109.0,
+      "mediciones": 1759,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 18,
+      "no2_medio": 19.45,
+      "no2_maximo": 125.0,
+      "mediciones": 1762,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 19,
+      "no2_medio": 24.22,
+      "no2_maximo": 136.0,
+      "mediciones": 1761,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 20,
+      "no2_medio": 29.57,
+      "no2_maximo": 161.0,
+      "mediciones": 1761,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 21,
+      "no2_medio": 35.11,
+      "no2_maximo": 163.0,
+      "mediciones": 1761,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 22,
+      "no2_medio": 38.94,
+      "no2_maximo": 157.0,
+      "mediciones": 1761,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 27,
+      "hora": 23,
+      "no2_medio": 41.42,
+      "no2_maximo": 146.0,
+      "mediciones": 1762,
+      "nombre": "Barajas Pueblo"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 0,
+      "no2_medio": 32.49,
+      "no2_maximo": 117.0,
+      "mediciones": 1684,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 1,
+      "no2_medio": 30.95,
+      "no2_maximo": 115.0,
+      "mediciones": 1683,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 2,
+      "no2_medio": 28.17,
+      "no2_maximo": 103.0,
+      "mediciones": 1683,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 3,
+      "no2_medio": 25.07,
+      "no2_maximo": 92.0,
+      "mediciones": 1683,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 4,
+      "no2_medio": 21.78,
+      "no2_maximo": 89.0,
+      "mediciones": 1682,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 5,
+      "no2_medio": 19.91,
+      "no2_maximo": 86.0,
+      "mediciones": 1681,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 6,
+      "no2_medio": 19.66,
+      "no2_maximo": 71.0,
+      "mediciones": 1681,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 7,
+      "no2_medio": 21.62,
+      "no2_maximo": 69.0,
+      "mediciones": 1681,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 8,
+      "no2_medio": 29.98,
+      "no2_maximo": 83.0,
+      "mediciones": 1675,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 9,
+      "no2_medio": 37.18,
+      "no2_maximo": 92.0,
+      "mediciones": 1659,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 10,
+      "no2_medio": 36.81,
+      "no2_maximo": 110.0,
+      "mediciones": 1640,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 11,
+      "no2_medio": 33.01,
+      "no2_maximo": 95.0,
+      "mediciones": 1636,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 12,
+      "no2_medio": 29.95,
+      "no2_maximo": 100.0,
+      "mediciones": 1636,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 13,
+      "no2_medio": 26.58,
+      "no2_maximo": 110.0,
+      "mediciones": 1642,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 14,
+      "no2_medio": 22.93,
+      "no2_maximo": 156.0,
+      "mediciones": 1663,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 15,
+      "no2_medio": 19.08,
+      "no2_maximo": 84.0,
+      "mediciones": 1667,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 16,
+      "no2_medio": 18.23,
+      "no2_maximo": 86.0,
+      "mediciones": 1676,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 17,
+      "no2_medio": 18.52,
+      "no2_maximo": 95.0,
+      "mediciones": 1679,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 18,
+      "no2_medio": 19.7,
+      "no2_maximo": 90.0,
+      "mediciones": 1680,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 19,
+      "no2_medio": 22.21,
+      "no2_maximo": 102.0,
+      "mediciones": 1682,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 20,
+      "no2_medio": 26.13,
+      "no2_maximo": 122.0,
+      "mediciones": 1683,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 21,
+      "no2_medio": 30.43,
+      "no2_maximo": 130.0,
+      "mediciones": 1684,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 22,
+      "no2_medio": 34.07,
+      "no2_maximo": 122.0,
+      "mediciones": 1684,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 35,
+      "hora": 23,
+      "no2_medio": 34.46,
+      "no2_maximo": 120.0,
+      "mediciones": 1684,
+      "nombre": "Plaza del Carmen"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 0,
+      "no2_medio": 31.8,
+      "no2_maximo": 142.0,
+      "mediciones": 1750,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 1,
+      "no2_medio": 27.72,
+      "no2_maximo": 139.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 2,
+      "no2_medio": 24.36,
+      "no2_maximo": 114.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 3,
+      "no2_medio": 19.81,
+      "no2_maximo": 114.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 4,
+      "no2_medio": 16.97,
+      "no2_maximo": 89.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 5,
+      "no2_medio": 15.37,
+      "no2_maximo": 77.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 6,
+      "no2_medio": 15.83,
+      "no2_maximo": 69.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 7,
+      "no2_medio": 21.23,
+      "no2_maximo": 73.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 8,
+      "no2_medio": 31.3,
+      "no2_maximo": 90.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 9,
+      "no2_medio": 36.66,
+      "no2_maximo": 117.0,
+      "mediciones": 1743,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 10,
+      "no2_medio": 34.14,
+      "no2_maximo": 126.0,
+      "mediciones": 1734,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 11,
+      "no2_medio": 28.43,
+      "no2_maximo": 101.0,
+      "mediciones": 1730,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 12,
+      "no2_medio": 25.0,
+      "no2_maximo": 110.0,
+      "mediciones": 1728,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 13,
+      "no2_medio": 22.55,
+      "no2_maximo": 96.0,
+      "mediciones": 1724,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 14,
+      "no2_medio": 20.66,
+      "no2_maximo": 117.0,
+      "mediciones": 1729,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 15,
+      "no2_medio": 18.86,
+      "no2_maximo": 101.0,
+      "mediciones": 1737,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 16,
+      "no2_medio": 17.36,
+      "no2_maximo": 108.0,
+      "mediciones": 1744,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 17,
+      "no2_medio": 17.59,
+      "no2_maximo": 99.0,
+      "mediciones": 1748,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 18,
+      "no2_medio": 20.65,
+      "no2_maximo": 104.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 19,
+      "no2_medio": 25.13,
+      "no2_maximo": 117.0,
+      "mediciones": 1749,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 20,
+      "no2_medio": 30.47,
+      "no2_maximo": 142.0,
+      "mediciones": 1750,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 21,
+      "no2_medio": 34.65,
+      "no2_maximo": 147.0,
+      "mediciones": 1750,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 22,
+      "no2_medio": 37.47,
+      "no2_maximo": 143.0,
+      "mediciones": 1750,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 36,
+      "hora": 23,
+      "no2_medio": 36.22,
+      "no2_maximo": 133.0,
+      "mediciones": 1751,
+      "nombre": "Moratalaz"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 0,
+      "no2_medio": 31.98,
+      "no2_maximo": 147.0,
+      "mediciones": 1759,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 1,
+      "no2_medio": 28.28,
+      "no2_maximo": 144.0,
+      "mediciones": 1759,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 2,
+      "no2_medio": 23.3,
+      "no2_maximo": 110.0,
+      "mediciones": 1759,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 3,
+      "no2_medio": 18.89,
+      "no2_maximo": 96.0,
+      "mediciones": 1759,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 4,
+      "no2_medio": 15.95,
+      "no2_maximo": 101.0,
+      "mediciones": 1758,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 5,
+      "no2_medio": 14.23,
+      "no2_maximo": 79.0,
+      "mediciones": 1758,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 6,
+      "no2_medio": 14.07,
+      "no2_maximo": 82.0,
+      "mediciones": 1758,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 7,
+      "no2_medio": 18.56,
+      "no2_maximo": 80.0,
+      "mediciones": 1758,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 8,
+      "no2_medio": 29.9,
+      "no2_maximo": 119.0,
+      "mediciones": 1757,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 9,
+      "no2_medio": 39.62,
+      "no2_maximo": 138.0,
+      "mediciones": 1748,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 10,
+      "no2_medio": 36.98,
+      "no2_maximo": 152.0,
+      "mediciones": 1716,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 11,
+      "no2_medio": 29.98,
+      "no2_maximo": 109.0,
+      "mediciones": 1706,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 12,
+      "no2_medio": 26.92,
+      "no2_maximo": 107.0,
+      "mediciones": 1707,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 13,
+      "no2_medio": 24.79,
+      "no2_maximo": 110.0,
+      "mediciones": 1710,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 14,
+      "no2_medio": 22.23,
+      "no2_maximo": 111.0,
+      "mediciones": 1722,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 15,
+      "no2_medio": 20.09,
+      "no2_maximo": 101.0,
+      "mediciones": 1738,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 16,
+      "no2_medio": 18.5,
+      "no2_maximo": 102.0,
+      "mediciones": 1750,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 17,
+      "no2_medio": 18.85,
+      "no2_maximo": 102.0,
+      "mediciones": 1754,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 18,
+      "no2_medio": 21.17,
+      "no2_maximo": 106.0,
+      "mediciones": 1755,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 19,
+      "no2_medio": 26.25,
+      "no2_maximo": 140.0,
+      "mediciones": 1755,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 20,
+      "no2_medio": 31.39,
+      "no2_maximo": 176.0,
+      "mediciones": 1757,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 21,
+      "no2_medio": 36.19,
+      "no2_maximo": 166.0,
+      "mediciones": 1757,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 22,
+      "no2_medio": 39.16,
+      "no2_maximo": 167.0,
+      "mediciones": 1758,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 38,
+      "hora": 23,
+      "no2_medio": 35.55,
+      "no2_maximo": 161.0,
+      "mediciones": 1759,
+      "nombre": "Cuatro Caminos"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 0,
+      "no2_medio": 36.48,
+      "no2_maximo": 148.0,
+      "mediciones": 1757,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 1,
+      "no2_medio": 29.77,
+      "no2_maximo": 141.0,
+      "mediciones": 1757,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 2,
+      "no2_medio": 23.28,
+      "no2_maximo": 141.0,
+      "mediciones": 1757,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 3,
+      "no2_medio": 18.35,
+      "no2_maximo": 103.0,
+      "mediciones": 1756,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 4,
+      "no2_medio": 15.46,
+      "no2_maximo": 88.0,
+      "mediciones": 1756,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 5,
+      "no2_medio": 14.05,
+      "no2_maximo": 75.0,
+      "mediciones": 1755,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 6,
+      "no2_medio": 14.55,
+      "no2_maximo": 78.0,
+      "mediciones": 1755,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 7,
+      "no2_medio": 19.59,
+      "no2_maximo": 82.0,
+      "mediciones": 1755,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 8,
+      "no2_medio": 30.55,
+      "no2_maximo": 111.0,
+      "mediciones": 1754,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 9,
+      "no2_medio": 36.27,
+      "no2_maximo": 137.0,
+      "mediciones": 1744,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 10,
+      "no2_medio": 32.23,
+      "no2_maximo": 142.0,
+      "mediciones": 1742,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 11,
+      "no2_medio": 25.76,
+      "no2_maximo": 112.0,
+      "mediciones": 1737,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 12,
+      "no2_medio": 22.13,
+      "no2_maximo": 93.0,
+      "mediciones": 1736,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 13,
+      "no2_medio": 20.2,
+      "no2_maximo": 87.0,
+      "mediciones": 1737,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 14,
+      "no2_medio": 18.67,
+      "no2_maximo": 92.0,
+      "mediciones": 1745,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 15,
+      "no2_medio": 17.13,
+      "no2_maximo": 90.0,
+      "mediciones": 1750,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 16,
+      "no2_medio": 15.87,
+      "no2_maximo": 94.0,
+      "mediciones": 1752,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 17,
+      "no2_medio": 16.22,
+      "no2_maximo": 94.0,
+      "mediciones": 1754,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 18,
+      "no2_medio": 19.29,
+      "no2_maximo": 103.0,
+      "mediciones": 1756,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 19,
+      "no2_medio": 24.69,
+      "no2_maximo": 125.0,
+      "mediciones": 1756,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 20,
+      "no2_medio": 30.82,
+      "no2_maximo": 144.0,
+      "mediciones": 1757,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 21,
+      "no2_medio": 37.05,
+      "no2_maximo": 166.0,
+      "mediciones": 1758,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 22,
+      "no2_medio": 42.28,
+      "no2_maximo": 186.0,
+      "mediciones": 1756,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 39,
+      "hora": 23,
+      "no2_medio": 42.48,
+      "no2_maximo": 180.0,
+      "mediciones": 1758,
+      "nombre": "Barrio del Pilar"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 0,
+      "no2_medio": 35.59,
+      "no2_maximo": 147.0,
+      "mediciones": 1763,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 1,
+      "no2_medio": 30.85,
+      "no2_maximo": 132.0,
+      "mediciones": 1763,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 2,
+      "no2_medio": 26.92,
+      "no2_maximo": 126.0,
+      "mediciones": 1761,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 3,
+      "no2_medio": 22.04,
+      "no2_maximo": 132.0,
+      "mediciones": 1760,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 4,
+      "no2_medio": 18.69,
+      "no2_maximo": 106.0,
+      "mediciones": 1760,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 5,
+      "no2_medio": 17.55,
+      "no2_maximo": 83.0,
+      "mediciones": 1759,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 6,
+      "no2_medio": 18.42,
+      "no2_maximo": 73.0,
+      "mediciones": 1759,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 7,
+      "no2_medio": 25.76,
+      "no2_maximo": 77.0,
+      "mediciones": 1759,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 8,
+      "no2_medio": 35.52,
+      "no2_maximo": 96.0,
+      "mediciones": 1758,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 9,
+      "no2_medio": 39.84,
+      "no2_maximo": 127.0,
+      "mediciones": 1755,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 10,
+      "no2_medio": 36.63,
+      "no2_maximo": 121.0,
+      "mediciones": 1751,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 11,
+      "no2_medio": 29.86,
+      "no2_maximo": 113.0,
+      "mediciones": 1750,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 12,
+      "no2_medio": 25.65,
+      "no2_maximo": 113.0,
+      "mediciones": 1752,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 13,
+      "no2_medio": 22.3,
+      "no2_maximo": 103.0,
+      "mediciones": 1754,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 14,
+      "no2_medio": 19.76,
+      "no2_maximo": 113.0,
+      "mediciones": 1756,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 15,
+      "no2_medio": 18.0,
+      "no2_maximo": 109.0,
+      "mediciones": 1761,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 16,
+      "no2_medio": 17.09,
+      "no2_maximo": 115.0,
+      "mediciones": 1762,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 17,
+      "no2_medio": 17.73,
+      "no2_maximo": 97.0,
+      "mediciones": 1762,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 18,
+      "no2_medio": 20.96,
+      "no2_maximo": 100.0,
+      "mediciones": 1762,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 19,
+      "no2_medio": 26.24,
+      "no2_maximo": 115.0,
+      "mediciones": 1762,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 20,
+      "no2_medio": 32.2,
+      "no2_maximo": 126.0,
+      "mediciones": 1761,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 21,
+      "no2_medio": 36.61,
+      "no2_maximo": 140.0,
+      "mediciones": 1761,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 22,
+      "no2_medio": 39.87,
+      "no2_maximo": 139.0,
+      "mediciones": 1763,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 40,
+      "hora": 23,
+      "no2_medio": 39.98,
+      "no2_maximo": 142.0,
+      "mediciones": 1764,
+      "nombre": "Vallecas"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 0,
+      "no2_medio": 32.94,
+      "no2_maximo": 137.0,
+      "mediciones": 1759,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 1,
+      "no2_medio": 29.7,
+      "no2_maximo": 128.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 2,
+      "no2_medio": 26.63,
+      "no2_maximo": 110.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 3,
+      "no2_medio": 22.98,
+      "no2_maximo": 97.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 4,
+      "no2_medio": 20.24,
+      "no2_maximo": 93.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 5,
+      "no2_medio": 18.05,
+      "no2_maximo": 91.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 6,
+      "no2_medio": 17.12,
+      "no2_maximo": 84.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 7,
+      "no2_medio": 20.99,
+      "no2_maximo": 87.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 8,
+      "no2_medio": 30.2,
+      "no2_maximo": 98.0,
+      "mediciones": 1758,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 9,
+      "no2_medio": 35.05,
+      "no2_maximo": 96.0,
+      "mediciones": 1746,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 10,
+      "no2_medio": 33.25,
+      "no2_maximo": 104.0,
+      "mediciones": 1740,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 11,
+      "no2_medio": 27.83,
+      "no2_maximo": 96.0,
+      "mediciones": 1740,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 12,
+      "no2_medio": 23.03,
+      "no2_maximo": 104.0,
+      "mediciones": 1738,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 13,
+      "no2_medio": 19.38,
+      "no2_maximo": 101.0,
+      "mediciones": 1740,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 14,
+      "no2_medio": 16.22,
+      "no2_maximo": 89.0,
+      "mediciones": 1752,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 15,
+      "no2_medio": 14.02,
+      "no2_maximo": 88.0,
+      "mediciones": 1753,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 16,
+      "no2_medio": 12.94,
+      "no2_maximo": 86.0,
+      "mediciones": 1753,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 17,
+      "no2_medio": 12.9,
+      "no2_maximo": 88.0,
+      "mediciones": 1755,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 18,
+      "no2_medio": 15.18,
+      "no2_maximo": 91.0,
+      "mediciones": 1755,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 19,
+      "no2_medio": 19.89,
+      "no2_maximo": 120.0,
+      "mediciones": 1755,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 20,
+      "no2_medio": 25.36,
+      "no2_maximo": 139.0,
+      "mediciones": 1758,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 21,
+      "no2_medio": 30.89,
+      "no2_maximo": 144.0,
+      "mediciones": 1759,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 22,
+      "no2_medio": 35.22,
+      "no2_maximo": 131.0,
+      "mediciones": 1759,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 47,
+      "hora": 23,
+      "no2_medio": 35.79,
+      "no2_maximo": 130.0,
+      "mediciones": 1760,
+      "nombre": "Méndez Álvaro"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 0,
+      "no2_medio": 28.42,
+      "no2_maximo": 126.0,
+      "mediciones": 1764,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 1,
+      "no2_medio": 25.16,
+      "no2_maximo": 129.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 2,
+      "no2_medio": 21.45,
+      "no2_maximo": 124.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 3,
+      "no2_medio": 17.88,
+      "no2_maximo": 101.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 4,
+      "no2_medio": 15.25,
+      "no2_maximo": 95.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 5,
+      "no2_medio": 13.24,
+      "no2_maximo": 87.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 6,
+      "no2_medio": 12.95,
+      "no2_maximo": 81.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 7,
+      "no2_medio": 16.33,
+      "no2_maximo": 79.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 8,
+      "no2_medio": 26.18,
+      "no2_maximo": 92.0,
+      "mediciones": 1763,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 9,
+      "no2_medio": 32.06,
+      "no2_maximo": 96.0,
+      "mediciones": 1761,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 10,
+      "no2_medio": 29.77,
+      "no2_maximo": 98.0,
+      "mediciones": 1757,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 11,
+      "no2_medio": 25.6,
+      "no2_maximo": 94.0,
+      "mediciones": 1756,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 12,
+      "no2_medio": 23.32,
+      "no2_maximo": 88.0,
+      "mediciones": 1753,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 13,
+      "no2_medio": 22.0,
+      "no2_maximo": 100.0,
+      "mediciones": 1752,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 14,
+      "no2_medio": 20.79,
+      "no2_maximo": 88.0,
+      "mediciones": 1753,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 15,
+      "no2_medio": 19.52,
+      "no2_maximo": 99.0,
+      "mediciones": 1755,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 16,
+      "no2_medio": 17.79,
+      "no2_maximo": 91.0,
+      "mediciones": 1756,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 17,
+      "no2_medio": 17.95,
+      "no2_maximo": 89.0,
+      "mediciones": 1758,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 18,
+      "no2_medio": 20.33,
+      "no2_maximo": 101.0,
+      "mediciones": 1761,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 19,
+      "no2_medio": 24.39,
+      "no2_maximo": 127.0,
+      "mediciones": 1761,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 20,
+      "no2_medio": 28.39,
+      "no2_maximo": 145.0,
+      "mediciones": 1762,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 21,
+      "no2_medio": 32.01,
+      "no2_maximo": 162.0,
+      "mediciones": 1762,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 22,
+      "no2_medio": 33.24,
+      "no2_maximo": 139.0,
+      "mediciones": 1762,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 48,
+      "hora": 23,
+      "no2_medio": 30.89,
+      "no2_maximo": 137.0,
+      "mediciones": 1762,
+      "nombre": "Castellana"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 0,
+      "no2_medio": 22.82,
+      "no2_maximo": 127.0,
+      "mediciones": 1753,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 1,
+      "no2_medio": 21.47,
+      "no2_maximo": 131.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 2,
+      "no2_medio": 19.94,
+      "no2_maximo": 110.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 3,
+      "no2_medio": 17.7,
+      "no2_maximo": 105.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 4,
+      "no2_medio": 15.45,
+      "no2_maximo": 88.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 5,
+      "no2_medio": 13.46,
+      "no2_maximo": 76.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 6,
+      "no2_medio": 12.5,
+      "no2_maximo": 70.0,
+      "mediciones": 1754,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 7,
+      "no2_medio": 13.86,
+      "no2_maximo": 69.0,
+      "mediciones": 1754,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 8,
+      "no2_medio": 20.18,
+      "no2_maximo": 65.0,
+      "mediciones": 1747,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 9,
+      "no2_medio": 26.98,
+      "no2_maximo": 83.0,
+      "mediciones": 1722,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 10,
+      "no2_medio": 28.18,
+      "no2_maximo": 84.0,
+      "mediciones": 1703,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 11,
+      "no2_medio": 25.58,
+      "no2_maximo": 93.0,
+      "mediciones": 1702,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 12,
+      "no2_medio": 22.0,
+      "no2_maximo": 94.0,
+      "mediciones": 1706,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 13,
+      "no2_medio": 19.14,
+      "no2_maximo": 96.0,
+      "mediciones": 1710,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 14,
+      "no2_medio": 16.17,
+      "no2_maximo": 87.0,
+      "mediciones": 1723,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 15,
+      "no2_medio": 13.84,
+      "no2_maximo": 93.0,
+      "mediciones": 1742,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 16,
+      "no2_medio": 12.32,
+      "no2_maximo": 91.0,
+      "mediciones": 1752,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 17,
+      "no2_medio": 11.73,
+      "no2_maximo": 90.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 18,
+      "no2_medio": 12.31,
+      "no2_maximo": 83.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 19,
+      "no2_medio": 13.95,
+      "no2_maximo": 79.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 20,
+      "no2_medio": 16.88,
+      "no2_maximo": 82.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 21,
+      "no2_medio": 19.87,
+      "no2_maximo": 101.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 22,
+      "no2_medio": 22.45,
+      "no2_maximo": 112.0,
+      "mediciones": 1755,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 49,
+      "hora": 23,
+      "no2_medio": 23.5,
+      "no2_maximo": 119.0,
+      "mediciones": 1754,
+      "nombre": "Parque del Retiro"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 0,
+      "no2_medio": 32.82,
+      "no2_maximo": 155.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 1,
+      "no2_medio": 26.85,
+      "no2_maximo": 140.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 2,
+      "no2_medio": 21.52,
+      "no2_maximo": 117.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 3,
+      "no2_medio": 18.39,
+      "no2_maximo": 117.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 4,
+      "no2_medio": 15.88,
+      "no2_maximo": 92.0,
+      "mediciones": 1761,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 5,
+      "no2_medio": 14.59,
+      "no2_maximo": 77.0,
+      "mediciones": 1761,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 6,
+      "no2_medio": 15.04,
+      "no2_maximo": 80.0,
+      "mediciones": 1761,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 7,
+      "no2_medio": 20.16,
+      "no2_maximo": 81.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 8,
+      "no2_medio": 30.88,
+      "no2_maximo": 103.0,
+      "mediciones": 1756,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 9,
+      "no2_medio": 35.57,
+      "no2_maximo": 109.0,
+      "mediciones": 1752,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 10,
+      "no2_medio": 31.04,
+      "no2_maximo": 105.0,
+      "mediciones": 1749,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 11,
+      "no2_medio": 26.02,
+      "no2_maximo": 101.0,
+      "mediciones": 1749,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 12,
+      "no2_medio": 24.13,
+      "no2_maximo": 87.0,
+      "mediciones": 1749,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 13,
+      "no2_medio": 23.57,
+      "no2_maximo": 99.0,
+      "mediciones": 1752,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 14,
+      "no2_medio": 23.45,
+      "no2_maximo": 106.0,
+      "mediciones": 1756,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 15,
+      "no2_medio": 23.48,
+      "no2_maximo": 95.0,
+      "mediciones": 1755,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 16,
+      "no2_medio": 22.37,
+      "no2_maximo": 96.0,
+      "mediciones": 1758,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 17,
+      "no2_medio": 22.4,
+      "no2_maximo": 102.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 18,
+      "no2_medio": 25.49,
+      "no2_maximo": 112.0,
+      "mediciones": 1761,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 19,
+      "no2_medio": 30.1,
+      "no2_maximo": 138.0,
+      "mediciones": 1761,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 20,
+      "no2_medio": 34.22,
+      "no2_maximo": 166.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 21,
+      "no2_medio": 37.55,
+      "no2_maximo": 158.0,
+      "mediciones": 1761,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 22,
+      "no2_medio": 38.51,
+      "no2_maximo": 164.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 50,
+      "hora": 23,
+      "no2_medio": 35.72,
+      "no2_maximo": 144.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Castilla"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 0,
+      "no2_medio": 38.83,
+      "no2_maximo": 148.0,
+      "mediciones": 1764,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 1,
+      "no2_medio": 33.51,
+      "no2_maximo": 128.0,
+      "mediciones": 1764,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 2,
+      "no2_medio": 28.97,
+      "no2_maximo": 120.0,
+      "mediciones": 1764,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 3,
+      "no2_medio": 24.47,
+      "no2_maximo": 120.0,
+      "mediciones": 1764,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 4,
+      "no2_medio": 21.19,
+      "no2_maximo": 102.0,
+      "mediciones": 1764,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 5,
+      "no2_medio": 19.73,
+      "no2_maximo": 84.0,
+      "mediciones": 1763,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 6,
+      "no2_medio": 20.57,
+      "no2_maximo": 86.0,
+      "mediciones": 1763,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 7,
+      "no2_medio": 27.82,
+      "no2_maximo": 84.0,
+      "mediciones": 1763,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 8,
+      "no2_medio": 38.69,
+      "no2_maximo": 105.0,
+      "mediciones": 1762,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 9,
+      "no2_medio": 42.11,
+      "no2_maximo": 123.0,
+      "mediciones": 1757,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 10,
+      "no2_medio": 36.03,
+      "no2_maximo": 121.0,
+      "mediciones": 1755,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 11,
+      "no2_medio": 27.61,
+      "no2_maximo": 115.0,
+      "mediciones": 1750,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 12,
+      "no2_medio": 21.9,
+      "no2_maximo": 89.0,
+      "mediciones": 1748,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 13,
+      "no2_medio": 17.89,
+      "no2_maximo": 78.0,
+      "mediciones": 1742,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 14,
+      "no2_medio": 15.07,
+      "no2_maximo": 92.0,
+      "mediciones": 1743,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 15,
+      "no2_medio": 13.39,
+      "no2_maximo": 98.0,
+      "mediciones": 1751,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 16,
+      "no2_medio": 12.83,
+      "no2_maximo": 111.0,
+      "mediciones": 1755,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 17,
+      "no2_medio": 13.55,
+      "no2_maximo": 98.0,
+      "mediciones": 1757,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 18,
+      "no2_medio": 17.37,
+      "no2_maximo": 108.0,
+      "mediciones": 1760,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 19,
+      "no2_medio": 24.28,
+      "no2_maximo": 146.0,
+      "mediciones": 1761,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 20,
+      "no2_medio": 31.37,
+      "no2_maximo": 178.0,
+      "mediciones": 1761,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 21,
+      "no2_medio": 37.22,
+      "no2_maximo": 192.0,
+      "mediciones": 1762,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 22,
+      "no2_medio": 41.84,
+      "no2_maximo": 194.0,
+      "mediciones": 1763,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 54,
+      "hora": 23,
+      "no2_medio": 43.13,
+      "no2_maximo": 180.0,
+      "mediciones": 1763,
+      "nombre": "Ensanche de Vallecas"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 0,
+      "no2_medio": 44.72,
+      "no2_maximo": 160.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 1,
+      "no2_medio": 38.73,
+      "no2_maximo": 137.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 2,
+      "no2_medio": 32.93,
+      "no2_maximo": 122.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 3,
+      "no2_medio": 27.47,
+      "no2_maximo": 92.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 4,
+      "no2_medio": 24.3,
+      "no2_maximo": 90.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 5,
+      "no2_medio": 21.77,
+      "no2_maximo": 76.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 6,
+      "no2_medio": 23.03,
+      "no2_maximo": 87.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 7,
+      "no2_medio": 31.33,
+      "no2_maximo": 101.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 8,
+      "no2_medio": 40.79,
+      "no2_maximo": 128.0,
+      "mediciones": 1752,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 9,
+      "no2_medio": 43.04,
+      "no2_maximo": 126.0,
+      "mediciones": 1749,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 10,
+      "no2_medio": 40.11,
+      "no2_maximo": 120.0,
+      "mediciones": 1746,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 11,
+      "no2_medio": 34.76,
+      "no2_maximo": 108.0,
+      "mediciones": 1745,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 12,
+      "no2_medio": 30.36,
+      "no2_maximo": 113.0,
+      "mediciones": 1747,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 13,
+      "no2_medio": 27.0,
+      "no2_maximo": 99.0,
+      "mediciones": 1744,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 14,
+      "no2_medio": 24.76,
+      "no2_maximo": 92.0,
+      "mediciones": 1747,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 15,
+      "no2_medio": 23.86,
+      "no2_maximo": 92.0,
+      "mediciones": 1750,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 16,
+      "no2_medio": 21.79,
+      "no2_maximo": 88.0,
+      "mediciones": 1752,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 17,
+      "no2_medio": 22.54,
+      "no2_maximo": 85.0,
+      "mediciones": 1754,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 18,
+      "no2_medio": 27.28,
+      "no2_maximo": 109.0,
+      "mediciones": 1758,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 19,
+      "no2_medio": 35.25,
+      "no2_maximo": 153.0,
+      "mediciones": 1758,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 20,
+      "no2_medio": 43.41,
+      "no2_maximo": 175.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 21,
+      "no2_medio": 49.79,
+      "no2_maximo": 195.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 22,
+      "no2_medio": 53.93,
+      "no2_maximo": 180.0,
+      "mediciones": 1759,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 56,
+      "hora": 23,
+      "no2_medio": 51.48,
+      "no2_maximo": 178.0,
+      "mediciones": 1760,
+      "nombre": "Plaza Elíptica"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 0,
+      "no2_medio": 28.79,
+      "no2_maximo": 144.0,
+      "mediciones": 1764,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 1,
+      "no2_medio": 23.89,
+      "no2_maximo": 124.0,
+      "mediciones": 1763,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 2,
+      "no2_medio": 19.03,
+      "no2_maximo": 115.0,
+      "mediciones": 1763,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 3,
+      "no2_medio": 15.41,
+      "no2_maximo": 103.0,
+      "mediciones": 1763,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 4,
+      "no2_medio": 13.37,
+      "no2_maximo": 90.0,
+      "mediciones": 1762,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 5,
+      "no2_medio": 12.17,
+      "no2_maximo": 86.0,
+      "mediciones": 1762,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 6,
+      "no2_medio": 12.2,
+      "no2_maximo": 80.0,
+      "mediciones": 1762,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 7,
+      "no2_medio": 15.62,
+      "no2_maximo": 80.0,
+      "mediciones": 1762,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 8,
+      "no2_medio": 24.39,
+      "no2_maximo": 109.0,
+      "mediciones": 1762,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 9,
+      "no2_medio": 29.76,
+      "no2_maximo": 114.0,
+      "mediciones": 1758,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 10,
+      "no2_medio": 26.19,
+      "no2_maximo": 127.0,
+      "mediciones": 1757,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 11,
+      "no2_medio": 21.08,
+      "no2_maximo": 126.0,
+      "mediciones": 1757,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 12,
+      "no2_medio": 18.09,
+      "no2_maximo": 110.0,
+      "mediciones": 1754,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 13,
+      "no2_medio": 16.71,
+      "no2_maximo": 82.0,
+      "mediciones": 1755,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 14,
+      "no2_medio": 15.96,
+      "no2_maximo": 78.0,
+      "mediciones": 1755,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 15,
+      "no2_medio": 14.89,
+      "no2_maximo": 85.0,
+      "mediciones": 1756,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 16,
+      "no2_medio": 13.83,
+      "no2_maximo": 89.0,
+      "mediciones": 1759,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 17,
+      "no2_medio": 13.82,
+      "no2_maximo": 92.0,
+      "mediciones": 1760,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 18,
+      "no2_medio": 16.85,
+      "no2_maximo": 95.0,
+      "mediciones": 1760,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 19,
+      "no2_medio": 22.19,
+      "no2_maximo": 137.0,
+      "mediciones": 1761,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 20,
+      "no2_medio": 27.95,
+      "no2_maximo": 178.0,
+      "mediciones": 1763,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 21,
+      "no2_medio": 32.61,
+      "no2_maximo": 186.0,
+      "mediciones": 1763,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 22,
+      "no2_medio": 35.39,
+      "no2_maximo": 174.0,
+      "mediciones": 1763,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 57,
+      "hora": 23,
+      "no2_medio": 33.9,
+      "no2_maximo": 152.0,
+      "mediciones": 1764,
+      "nombre": "Sanchinarro"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 0,
+      "no2_medio": 13.37,
+      "no2_maximo": 87.0,
+      "mediciones": 1754,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 1,
+      "no2_medio": 11.3,
+      "no2_maximo": 79.0,
+      "mediciones": 1752,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 2,
+      "no2_medio": 9.3,
+      "no2_maximo": 78.0,
+      "mediciones": 1751,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 3,
+      "no2_medio": 8.09,
+      "no2_maximo": 78.0,
+      "mediciones": 1752,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 4,
+      "no2_medio": 7.41,
+      "no2_maximo": 71.0,
+      "mediciones": 1752,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 5,
+      "no2_medio": 7.04,
+      "no2_maximo": 60.0,
+      "mediciones": 1752,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 6,
+      "no2_medio": 7.4,
+      "no2_maximo": 64.0,
+      "mediciones": 1752,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 7,
+      "no2_medio": 12.39,
+      "no2_maximo": 62.0,
+      "mediciones": 1754,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 8,
+      "no2_medio": 18.56,
+      "no2_maximo": 60.0,
+      "mediciones": 1754,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 9,
+      "no2_medio": 15.73,
+      "no2_maximo": 76.0,
+      "mediciones": 1746,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 10,
+      "no2_medio": 12.66,
+      "no2_maximo": 50.0,
+      "mediciones": 1744,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 11,
+      "no2_medio": 11.62,
+      "no2_maximo": 56.0,
+      "mediciones": 1742,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 12,
+      "no2_medio": 11.44,
+      "no2_maximo": 60.0,
+      "mediciones": 1739,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 13,
+      "no2_medio": 10.96,
+      "no2_maximo": 74.0,
+      "mediciones": 1739,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 14,
+      "no2_medio": 10.73,
+      "no2_maximo": 70.0,
+      "mediciones": 1745,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 15,
+      "no2_medio": 10.21,
+      "no2_maximo": 88.0,
+      "mediciones": 1746,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 16,
+      "no2_medio": 8.92,
+      "no2_maximo": 103.0,
+      "mediciones": 1750,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 17,
+      "no2_medio": 8.61,
+      "no2_maximo": 83.0,
+      "mediciones": 1755,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 18,
+      "no2_medio": 10.08,
+      "no2_maximo": 77.0,
+      "mediciones": 1755,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 19,
+      "no2_medio": 12.24,
+      "no2_maximo": 82.0,
+      "mediciones": 1755,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 20,
+      "no2_medio": 14.07,
+      "no2_maximo": 72.0,
+      "mediciones": 1756,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 21,
+      "no2_medio": 15.42,
+      "no2_maximo": 73.0,
+      "mediciones": 1756,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 22,
+      "no2_medio": 16.87,
+      "no2_maximo": 85.0,
+      "mediciones": 1758,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 58,
+      "hora": 23,
+      "no2_medio": 15.31,
+      "no2_maximo": 69.0,
+      "mediciones": 1757,
+      "nombre": "El Pardo"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 0,
+      "no2_medio": 28.04,
+      "no2_maximo": 122.0,
+      "mediciones": 1753,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 1,
+      "no2_medio": 26.34,
+      "no2_maximo": 108.0,
+      "mediciones": 1756,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 2,
+      "no2_medio": 23.14,
+      "no2_maximo": 129.0,
+      "mediciones": 1756,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 3,
+      "no2_medio": 18.55,
+      "no2_maximo": 117.0,
+      "mediciones": 1755,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 4,
+      "no2_medio": 15.7,
+      "no2_maximo": 99.0,
+      "mediciones": 1754,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 5,
+      "no2_medio": 14.17,
+      "no2_maximo": 77.0,
+      "mediciones": 1753,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 6,
+      "no2_medio": 14.73,
+      "no2_maximo": 72.0,
+      "mediciones": 1753,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 7,
+      "no2_medio": 18.79,
+      "no2_maximo": 70.0,
+      "mediciones": 1753,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 8,
+      "no2_medio": 27.54,
+      "no2_maximo": 87.0,
+      "mediciones": 1748,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 9,
+      "no2_medio": 30.62,
+      "no2_maximo": 111.0,
+      "mediciones": 1740,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 10,
+      "no2_medio": 26.78,
+      "no2_maximo": 115.0,
+      "mediciones": 1740,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 11,
+      "no2_medio": 22.06,
+      "no2_maximo": 103.0,
+      "mediciones": 1742,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 12,
+      "no2_medio": 18.69,
+      "no2_maximo": 91.0,
+      "mediciones": 1745,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 13,
+      "no2_medio": 16.14,
+      "no2_maximo": 82.0,
+      "mediciones": 1749,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 14,
+      "no2_medio": 14.26,
+      "no2_maximo": 76.0,
+      "mediciones": 1751,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 15,
+      "no2_medio": 12.28,
+      "no2_maximo": 92.0,
+      "mediciones": 1754,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 16,
+      "no2_medio": 11.44,
+      "no2_maximo": 96.0,
+      "mediciones": 1754,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 17,
+      "no2_medio": 11.64,
+      "no2_maximo": 95.0,
+      "mediciones": 1755,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 18,
+      "no2_medio": 13.28,
+      "no2_maximo": 101.0,
+      "mediciones": 1756,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 19,
+      "no2_medio": 16.99,
+      "no2_maximo": 119.0,
+      "mediciones": 1756,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 20,
+      "no2_medio": 21.76,
+      "no2_maximo": 159.0,
+      "mediciones": 1756,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 21,
+      "no2_medio": 25.74,
+      "no2_maximo": 146.0,
+      "mediciones": 1755,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 22,
+      "no2_medio": 29.3,
+      "no2_maximo": 138.0,
+      "mediciones": 1754,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 59,
+      "hora": 23,
+      "no2_medio": 30.14,
+      "no2_maximo": 134.0,
+      "mediciones": 1753,
+      "nombre": "Juan Carlos I"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 0,
+      "no2_medio": 25.69,
+      "no2_maximo": 126.0,
+      "mediciones": 1755,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 1,
+      "no2_medio": 22.5,
+      "no2_maximo": 135.0,
+      "mediciones": 1753,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 2,
+      "no2_medio": 19.39,
+      "no2_maximo": 97.0,
+      "mediciones": 1752,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 3,
+      "no2_medio": 16.86,
+      "no2_maximo": 91.0,
+      "mediciones": 1752,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 4,
+      "no2_medio": 14.79,
+      "no2_maximo": 86.0,
+      "mediciones": 1752,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 5,
+      "no2_medio": 13.62,
+      "no2_maximo": 85.0,
+      "mediciones": 1752,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 6,
+      "no2_medio": 13.86,
+      "no2_maximo": 76.0,
+      "mediciones": 1752,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 7,
+      "no2_medio": 17.42,
+      "no2_maximo": 73.0,
+      "mediciones": 1751,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 8,
+      "no2_medio": 28.69,
+      "no2_maximo": 90.0,
+      "mediciones": 1751,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 9,
+      "no2_medio": 33.44,
+      "no2_maximo": 103.0,
+      "mediciones": 1740,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 10,
+      "no2_medio": 28.27,
+      "no2_maximo": 103.0,
+      "mediciones": 1736,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 11,
+      "no2_medio": 21.89,
+      "no2_maximo": 101.0,
+      "mediciones": 1733,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 12,
+      "no2_medio": 18.17,
+      "no2_maximo": 105.0,
+      "mediciones": 1731,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 13,
+      "no2_medio": 16.43,
+      "no2_maximo": 90.0,
+      "mediciones": 1736,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 14,
+      "no2_medio": 15.44,
+      "no2_maximo": 81.0,
+      "mediciones": 1741,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 15,
+      "no2_medio": 14.33,
+      "no2_maximo": 81.0,
+      "mediciones": 1744,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 16,
+      "no2_medio": 13.55,
+      "no2_maximo": 90.0,
+      "mediciones": 1748,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 17,
+      "no2_medio": 13.49,
+      "no2_maximo": 92.0,
+      "mediciones": 1751,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 18,
+      "no2_medio": 15.73,
+      "no2_maximo": 93.0,
+      "mediciones": 1753,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 19,
+      "no2_medio": 19.17,
+      "no2_maximo": 100.0,
+      "mediciones": 1754,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 20,
+      "no2_medio": 23.19,
+      "no2_maximo": 106.0,
+      "mediciones": 1755,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 21,
+      "no2_medio": 26.7,
+      "no2_maximo": 113.0,
+      "mediciones": 1754,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 22,
+      "no2_medio": 29.1,
+      "no2_maximo": 118.0,
+      "mediciones": 1754,
+      "nombre": "Tres Olivos"
+    },
+    {
+      "ESTACION": 60,
+      "hora": 23,
+      "no2_medio": 28.35,
+      "no2_maximo": 103.0,
+      "mediciones": 1754,
+      "nombre": "Tres Olivos"
+    }
+  ]
+}

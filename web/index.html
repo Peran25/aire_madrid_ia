@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <link rel="icon" href="data:," />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Predicción NO₂ Madrid · Deep Learning (GRU v2)</title>
+  <link rel="icon" href="data:," />
+  <title>Predicción NO₂ Madrid · GRU en el navegador</title>
   <link rel="stylesheet" href="styles.css" />
   <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
@@ -12,79 +12,57 @@
 <body>
   <header class="topbar">
     <div>
-      <h1>Predicción Horaria de NO<sub>2</sub> en Madrid</h1>
-      <p class="subtitle">Red Neuronal Recurrente (GRU v2) · Inferencia 100% en navegador con TensorFlow.js + Open-Meteo</p>
+      <h1>Predicción horaria de NO<sub>2</sub> en Madrid</h1>
+      <p class="subtitle">Red GRU entrenada en Keras, ejecutada en tu navegador con TensorFlow.js. Todos los datos son reales.</p>
     </div>
-    <span id="estado-modelo" class="badge badge-loading">Cargando modelo GRU...</span>
+    <span id="estado-modelo" class="badge badge-loading">Cargando modelo...</span>
   </header>
 
   <main class="container">
     <section class="panel controles">
-      <h2>1. Configuración de Escenario y Estación</h2>
+      <h2>1. Elige una estación y un momento</h2>
+      <p class="info-text">
+        Se muestran los últimos días registrados, que el modelo no vio al entrenar. El modelo recibe
+        las 24 h anteriores al momento elegido y la meteorología de las 6 h siguientes, y predice el NO<sub>2</sub>
+        de esas 6 h. Después se compara con lo que realmente midió la estación.
+      </p>
       <div class="grid-form">
         <div class="campo">
-          <label for="select-estacion">Estación de Calidad del Aire</label>
-          <select id="select-estacion"></select>
+          <label for="select-estacion">Estación de calidad del aire</label>
+          <select id="select-estacion" disabled></select>
         </div>
-
         <div class="campo">
-          <label for="select-escenario">Perfil Histórico Últimas 24h (NO<sub>2</sub>)</label>
-          <select id="select-escenario">
-            <option value="trafico_alto">Hora punta / Tráfico intenso (65–95 µg/m³)</option>
-            <option value="moderado" selected>Día laborable moderado (35–55 µg/m³)</option>
-            <option value="despejado">Fin de semana / Aire limpio (15–30 µg/m³)</option>
-            <option value="episodio_alta">Episodio anticiclónico (95–135 µg/m³)</option>
-          </select>
-        </div>
-
-        <div class="campo">
-          <label for="no2-actual">Última lectura NO<sub>2</sub> (t<sub>0</sub>): <strong id="val-no2-actual">48</strong> µg/m³</label>
-          <input type="range" id="no2-actual" min="5" max="180" value="48" />
-        </div>
-
-        <div class="campo">
-          <label for="factor-viento">Multiplicador viento futuro (Open-Meteo): <strong id="val-viento">1.0x</strong></label>
-          <input type="range" id="factor-viento" min="0.2" max="2.5" step="0.1" value="1.0" />
+          <label for="select-momento">Momento de la predicción (hora local de Madrid)</label>
+          <input type="range" id="select-momento" min="0" max="0" value="0" disabled />
+          <strong id="val-momento">--</strong>
         </div>
       </div>
-
       <div class="acciones">
-        <button id="btn-predecir" class="btn-primary" disabled>Calcular Previsión t+1h … t+6h</button>
-        <span id="info-meteo" class="info-text">Consultando previsión meteorológica real de Madrid...</span>
+        <button id="btn-predecir" class="btn-primary" disabled>Predecir las 6 horas siguientes</button>
+        <button id="btn-evaluar" class="btn-primary" disabled>Evaluar todo el periodo</button>
+        <span id="info-estado" class="info-text" role="status" aria-live="polite"></span>
       </div>
+      <p id="info-evaluacion" class="info-text" role="status" aria-live="polite"></p>
     </section>
 
     <section class="panel kpis" id="panel-kpis">
-      <div class="kpi-card">
-        <span class="kpi-label">Previsión t+1h</span>
-        <span class="kpi-value" id="kpi-t1">-- µg/m³</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-label">Previsión t+3h</span>
-        <span class="kpi-value" id="kpi-t3">-- µg/m³</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-label">Previsión t+6h</span>
-        <span class="kpi-value" id="kpi-t6">-- µg/m³</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-label">Índice Calidad Aire (Máx. 6h)</span>
-        <span class="kpi-value" id="kpi-estado">--</span>
-      </div>
+      <div class="kpi-card"><span class="kpi-label">t+1 h · predicho / real</span><span class="kpi-value" id="kpi-t1">--</span></div>
+      <div class="kpi-card"><span class="kpi-label">t+3 h · predicho / real</span><span class="kpi-value" id="kpi-t3">--</span></div>
+      <div class="kpi-card"><span class="kpi-label">t+6 h · predicho / real</span><span class="kpi-value" id="kpi-t6">--</span></div>
+      <div class="kpi-card"><span class="kpi-label">Error medio de esta predicción</span><span class="kpi-value" id="kpi-error">--</span></div>
     </section>
 
     <section class="panel grafica-panel">
-      <h2>2. Evolución Histórica (24h) y Predicción Neuronal (6h)</h2>
-      <div class="chart-wrapper">
-        <canvas id="grafica-no2"></canvas>
-      </div>
+      <h2>2. NO<sub>2</sub> real de las últimas 24 h y predicción frente a realidad</h2>
+      <div class="chart-wrapper"><canvas id="grafica-no2"></canvas></div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>Entrenado con datos abiertos del Ayuntamiento de Madrid y Open-Meteo · MAE Test: 10.18 µg/m³</p>
+    <p id="pie">Datos del Ayuntamiento de Madrid y Open-Meteo.</p>
   </footer>
 
-  <script src="app.js?v=3"></script>
+  <script src="features.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
