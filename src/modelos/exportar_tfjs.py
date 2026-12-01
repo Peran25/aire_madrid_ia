@@ -1,0 +1,121 @@
+import sys
+import types
+from pathlib import Path
+import numpy as np
+import tensorflow as tf
+
+# Evitar errores de importación de paquetes opcionales de TFJS en Windows
+for mod in ("tensorflow_decision_forests", "tensorflowjs.converters.jax_conversion"):
+    sys.modules.setdefault(mod, types.ModuleType(mod))
+sys.modules["tensorflowjs.converters.jax_conversion"].convert_jax = None
+
+import tf_keras
+import tensorflowjs as tfjs
+
+
+def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
+    """Reconstruye el grafo funcional de Keras 3 en tf_keras leyendo su config."""
+    config = modelo_k3.get_config()
+    tensores = {}
+
+    for capa_cfg in config["layers"]:
+        clase = capa_cfg["class_name"]
+        cfg = capa_cfg["config"]
+        nombre = cfg["name"]
+
+        if clase == "InputLayer":
+            shape = tuple(cfg["batch_shape"][1:])
+            tensores[nombre] = tf_keras.Input(
+                shape=shape, dtype=cfg.get("dtype", "float32"), name=nombre
+            )
+            continue
+
+        # Resolver tensores de entrada desde inbound_nodes de Keras 3
+        inbound = capa_cfg["inbound_nodes"][0]["args"][0]
+        if isinstance(inbound, list):
+            x_in = [tensores[item["config"]["keras_history"][0]] for item in inbound]
+        else:
+            x_in = tensores[inbound["config"]["keras_history"][0]]
+
+        if clase == "GRU":
+            capa = tf_keras.layers.GRU(
+                units=cfg["units"],
+                activation=cfg.get("activation", "tanh"),
+                recurrent_activation=cfg.get("recurrent_activation", "sigmoid"),
+                return_sequences=cfg.get("return_sequences", False),
+                dropout=cfg.get("dropout", 0.0),
+                recurrent_dropout=cfg.get("recurrent_dropout", 0.0),
+                reset_after=cfg.get("reset_after", True),
+                name=nombre,
+            )
+        elif clase == "Dropout":
+            capa = tf_keras.layers.Dropout(rate=cfg["rate"], name=nombre)
+        elif clase == "Flatten":
+            capa = tf_keras.layers.Flatten(name=nombre)
+        elif clase == "Dense":
+            capa = tf_keras.layers.Dense(
+                units=cfg["units"],
+                activation=cfg.get("activation", "linear"),
+                name=nombre,
+            )
+        elif clase == "Concatenate":
+            capa = tf_keras.layers.Concatenate(axis=cfg.get("axis", -1), name=nombre)
+        elif clase == "LayerNormalization":
+            capa = tf_keras.layers.LayerNormalization(
+                axis=cfg.get("axis", -1),
+                epsilon=cfg.get("epsilon", 1e-3),
+                center=cfg.get("center", True),
+                scale=cfg.get("scale", True),
+                name=nombre,
+            )
+        elif clase == "BatchNormalization":
+            capa = tf_keras.layers.BatchNormalization(
+                axis=cfg.get("axis", -1),
+                epsilon=cfg.get("epsilon", 1e-3),
+                name=nombre,
+            )
+        else:
+            raise ValueError(f"Capa no soportada automáticamente: {clase}")
+
+        tensores[nombre] = capa(x_in)
+
+    def _resolver_capas(lista_capas):
+        if isinstance(lista_capas[0], str):
+            return [tensores[lista_capas[0]]]
+        return [tensores[item[0]] for item in lista_capas]
+
+    entradas = _resolver_capas(config["input_layers"])
+    salidas = _resolver_capas(config["output_layers"])
+    return tf_keras.Model(inputs=entradas, outputs=salidas, name=config["name"])
+
+
+def exportar():
+    ruta_keras = Path("models/mejor_gru_no2_v2.keras")
+    ruta_salida = Path("web/modelo_tfjs")
+    ruta_salida.mkdir(parents=True, exist_ok=True)
+
+    print("1. Cargando modelo entrenado desde Keras 3...")
+    modelo_k3 = tf.keras.models.load_model(ruta_keras)
+
+    print("2. Reconstruyendo arquitectura en tf_keras y transfiriendo pesos...")
+    modelo_tfjs = clonar_arquitectura_a_tf_keras(modelo_k3)
+    modelo_tfjs.set_weights(modelo_k3.get_weights())
+
+    # Verificación numérica de equivalencia exacta
+    rng = np.random.default_rng(42)
+    x_p_test = rng.standard_normal((4, 24, 40)).astype(np.float32)
+    x_f_test = rng.standard_normal((4, 6, 15)).astype(np.float32)
+    diff_max = np.max(np.abs(
+        modelo_k3.predict([x_p_test, x_f_test], verbose=0)
+        - modelo_tfjs.predict([x_p_test, x_f_test], verbose=0)
+    ))
+    print(f"3. Diferencia máxima de predicción Keras 3 vs TF.js: {diff_max:.2e}")
+    assert diff_max < 1e-4, f"Discrepancia numérica tras transferir pesos: {diff_max}"
+
+    print(f"4. Exportando a {ruta_salida}/ ...")
+    tfjs.converters.save_keras_model(modelo_tfjs, str(ruta_salida))
+    print("Exportación completada con éxito.")
+
+
+if __name__ == "__main__":
+    exportar()
