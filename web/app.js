@@ -137,8 +137,8 @@ async function ejecutarPrediccion() {
   }
 
   const predArray = tf.tidy(() => {
-    const tPasado = tf.tensor3d([seqPasado], [1, 24, 40], "float32");
-    const tFuturo = tf.tensor3d([seqFuturo], [1, 6, 15], "float32");
+    const tPasado = tf.tensor3d([seqPasado], [1, seqPasado.length, seqPasado[0].length], "float32");
+    const tFuturo = tf.tensor3d([seqFuturo], [1, seqFuturo.length, seqFuturo[0].length], "float32");
     const entradas = {};
     modelo.inputs.forEach((inp) => {
       entradas[inp.name] = inp.shape[1] === 24 ? tPasado : tFuturo;

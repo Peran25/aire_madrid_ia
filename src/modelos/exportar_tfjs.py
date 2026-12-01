@@ -14,6 +14,8 @@ setattr(sys.modules["tensorflowjs.converters.jax_conversion"], "convert_jax", No
 import tf_keras  # type: ignore[import-untyped]
 from tensorflowjs.converters import converter  # type: ignore[import-untyped]
 
+from src import config
+
 
 def clonar_arquitectura_a_tf_keras(modelo_k3: Any) -> Any:
     """Reconstruye el grafo funcional exacto de Keras 3 en tf_keras (reset_after=True)."""
@@ -103,8 +105,10 @@ def exportar() -> None:
     modelo_tf.set_weights(modelo_k3.get_weights())
 
     rng = np.random.default_rng(42)
-    x_p_test = rng.standard_normal((4, 24, 40)).astype(np.float32)
-    x_f_test = rng.standard_normal((4, 6, 15)).astype(np.float32)
+    x_p_test, x_f_test = (
+        rng.standard_normal((4, *entrada.shape[1:])).astype(np.float32)
+        for entrada in modelo_k3.inputs
+    )
     diff_max = float(np.max(np.abs(
         modelo_k3.predict([x_p_test, x_f_test], verbose=0)
         - modelo_tf.predict([x_p_test, x_f_test], verbose=0)
@@ -131,6 +135,8 @@ def exportar() -> None:
         str(ruta_salida),
     ]
     converter.pip_main()
+    # El escalador debe publicarse junto al modelo entrenado con el
+    shutil.copy(config.RUTA_ESCALADOR, ruta_salida / "scaler_params.json")
     print("Exportación GraphModel completada con éxito.")
 
 

@@ -51,8 +51,13 @@ def test_artefactos_web_tfjs_existen_y_son_validos() -> None:
     assert datos_modelo["format"] == "graph-model"
 
     datos_scaler = json.loads(scaler_json.read_text(encoding="utf-8"))
-    assert isinstance(datos_scaler, dict) and len(datos_scaler) > 0
-    assert any(
-        isinstance(v, list) and len(v) in (24, 40)
-        for v in datos_scaler.values()
-    )
+    estaciones = datos_scaler["cols_estacion"]
+    assert [e["col"] for e in datos_scaler["estaciones_info"]] == estaciones
+    assert len(datos_scaler["mean"]) == len(datos_scaler["cols_continuas"])
+
+    # El modelo publicado debe esperar las mismas variables que describe el escalador
+    entradas = datos_modelo["signature"]["inputs"]
+    variables_pasado = int(entradas["entrada_pasado"]["tensorShape"]["dim"][2]["size"])
+    variables_futuro = int(entradas["entrada_futuro"]["tensorShape"]["dim"][2]["size"])
+    # Pasado = futuro + NO2 + una columna por estacion
+    assert variables_pasado == variables_futuro + 1 + len(estaciones)

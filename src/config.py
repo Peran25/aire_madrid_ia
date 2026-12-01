@@ -21,7 +21,24 @@ DIR_WEB_MODELO: Path = RAIZ / "web" / "modelo_tfjs"
 RUTA_NO2_HORARIO: Path = DIR_DATOS / "processed" / "no2_madrid_horario.parquet"
 RUTA_DATASET_COMPLETO: Path = DIR_DATOS / "processed" / "dataset_madrid_completo.parquet"
 
+PATRON_CSV_CRUDOS: str = str(DIR_DATOS / "raw" / "**" / "*.csv")
+RUTA_TENSORES: Path = DIR_DATOS / "processed" / "tensores_no2_v2.npz"
+RUTA_ESCALADOR: Path = DIR_DATOS / "processed" / "scaler_params.json"
+RUTA_MUESTRA: Path = DIR_DATOS / "sample_data.parquet"
+
 SEMILLA: int = 42
+
+# ETL
+MAGNITUD_NO2: int = 8
+MAX_HUECO_HORAS: int = 3
+# La estacion 55 no tiene datos desde 2025: no se puede validar ni probar
+ESTACIONES_EXCLUIDAS: frozenset[int] = frozenset({55})
+
+# Reparto temporal (las marcas indican el final de cada hora medida)
+INICIO_VALIDACION: str = "2025-01-01 01:00"
+INICIO_TEST: str = "2026-01-01 01:00"
+VENTANA_PASADO_HORAS: int = 24
+HORIZONTE_HORAS: int = 6
 
 OPENMETEO_BASE_URL: str = os.getenv(
     "OPENMETEO_BASE_URL", "https://archive-api.open-meteo.com/v1/archive"
