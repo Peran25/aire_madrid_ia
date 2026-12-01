@@ -40,6 +40,18 @@ INICIO_TEST: str = "2026-01-01 01:00"
 VENTANA_PASADO_HORAS: int = 24
 HORIZONTE_HORAS: int = 6
 
+# Entrenamiento
+RUTA_MODELO: Path = DIR_MODELOS / "mejor_gru_no2_v2.keras"
+EPOCAS: int = 25
+TAMANO_LOTE: int = 256
+TAMANO_LOTE_PREDICCION: int = 512
+TASA_APRENDIZAJE: float = 1e-3
+DECAIMIENTO_PESOS: float = 1e-3
+HUBER_DELTA: float = 15.0  # amplio para no aplanar los picos de NO2
+PACIENCIA_PARADA: int = 5
+PACIENCIA_TASA: int = 2
+FACTOR_TASA: float = 0.5
+
 OPENMETEO_BASE_URL: str = os.getenv(
     "OPENMETEO_BASE_URL", "https://archive-api.open-meteo.com/v1/archive"
 )

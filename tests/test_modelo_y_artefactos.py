@@ -7,7 +7,7 @@ import tensorflow as tf
 
 def test_clonar_arquitectura_gru_v2() -> None:
     pytest.importorskip("tf_keras")
-    from src.modelos.exportar_tfjs import clonar_arquitectura_a_tf_keras
+    from src.modelos.exportar_tfjs import clonar_arquitectura_a_tf_keras, transferir_pesos
 
     inp_pasado = tf.keras.Input(shape=(24, 40), name="input_pasado")
     inp_futuro = tf.keras.Input(shape=(6, 15), name="input_futuro")
@@ -19,13 +19,14 @@ def test_clonar_arquitectura_gru_v2() -> None:
 
     x2 = tf.keras.layers.Flatten(name="flat_futuro")(inp_futuro)
     x2 = tf.keras.layers.Dense(8, activation="relu", name="dense_futuro")(x2)
+    x2 = tf.keras.layers.BatchNormalization(name="bn_futuro")(x2)
 
     concat = tf.keras.layers.Concatenate(name="concat")([x1, x2])
     salida = tf.keras.layers.Dense(6, name="salida_no2")(concat)
 
     modelo_k3 = tf.keras.Model(inputs=[inp_pasado, inp_futuro], outputs=salida, name="test_gru")
     modelo_tf = clonar_arquitectura_a_tf_keras(modelo_k3)
-    modelo_tf.set_weights(modelo_k3.get_weights())
+    transferir_pesos(modelo_k3, modelo_tf)
 
     rng = np.random.default_rng(123)
     xp = rng.standard_normal((2, 24, 40)).astype(np.float32)

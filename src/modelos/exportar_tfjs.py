@@ -49,6 +49,8 @@ def clonar_arquitectura_a_tf_keras(modelo_k3: Any) -> Any:
                 dropout=cfg.get("dropout", 0.0),
                 recurrent_dropout=cfg.get("recurrent_dropout", 0.0),
                 reset_after=cfg.get("reset_after", True),
+                # Sin bucles en el grafo: TF.js puede usar execute() dentro de tf.tidy()
+                unroll=True,
                 name=nombre,
             )
         elif clase == "Dropout":
@@ -92,6 +94,22 @@ def clonar_arquitectura_a_tf_keras(modelo_k3: Any) -> Any:
     return tf_keras.Model(inputs=entradas, outputs=salidas, name=config["name"])
 
 
+def transferir_pesos(origen: Any, destino: Any) -> None:
+    """Copia los pesos capa a capa.
+
+    Keras 3 y tf_keras pueden ordenar de forma distinta la lista global de pesos
+    cuando hay capas con pesos no entrenables, como BatchNormalization.
+
+    Args:
+        origen: Modelo de Keras 3.
+        destino: Copia en tf_keras con los mismos nombres de capa.
+    """
+    for capa in origen.layers:
+        copia = destino.get_layer(capa.name)
+        if copia.weights:
+            copia.set_weights(capa.get_weights())
+
+
 def exportar() -> None:
     ruta_keras = Path("models/mejor_gru_no2_v2.keras")
     ruta_saved = Path("saved_model/gru_no2_v2_tf")
@@ -102,7 +120,7 @@ def exportar() -> None:
 
     print("2. Reconstruyendo arquitectura exacta en tf_keras y transfiriendo pesos...")
     modelo_tf = clonar_arquitectura_a_tf_keras(modelo_k3)
-    modelo_tf.set_weights(modelo_k3.get_weights())
+    transferir_pesos(modelo_k3, modelo_tf)
 
     rng = np.random.default_rng(42)
     x_p_test, x_f_test = (
