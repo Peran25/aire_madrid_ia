@@ -1,0 +1,40 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+.conda/
+
+# Credenciales
+.env
+*.env
+
+# Datos pesados y pesos (se regeneran; ver data/README.md)
+data/*
+!data/README.md
+!data/sample_data.parquet
+!data/.gitkeep
+*.csv
+*.parquet
+!data/sample_data.parquet
+*.pt
+*.pth
+*.h5
+*.keras
+models/
+saved_model/
+
+# El modelo convertido para TF.js SI se versiona (la demo web lo necesita)
+!web/modelo_tfjs/
+!web/modelo_tfjs/**
+
+# Cache y herramientas
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/

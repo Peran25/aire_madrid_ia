@@ -1,0 +1,22 @@
+# Datos
+numpy
+pandas
+pyarrow
+# Ingesta y validacion
+httpx
+tenacity
+pydantic>=2
+python-dotenv
+# Deep Learning (Keras 3)
+tensorflow>=2.16
+scikit-learn
+matplotlib
+# Calidad
+pytest
+pytest-cov
+pytest-asyncio
+mypy
+pandas-stubs
+# Conversion a TF.js: instalar aparte y probar el PRIMER dia
+# (puede chocar con las dependencias de TensorFlow; ver README)
+# tensorflowjs
