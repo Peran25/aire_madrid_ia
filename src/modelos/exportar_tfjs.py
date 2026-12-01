@@ -2,22 +2,23 @@ import shutil
 import sys
 import types
 from pathlib import Path
+from typing import Any
 import numpy as np
 import tensorflow as tf
 
 # Evitar errores de importación de paquetes opcionales de TFJS en Windows
 for mod in ("tensorflow_decision_forests", "tensorflowjs.converters.jax_conversion"):
     sys.modules.setdefault(mod, types.ModuleType(mod))
-sys.modules["tensorflowjs.converters.jax_conversion"].convert_jax = None
+setattr(sys.modules["tensorflowjs.converters.jax_conversion"], "convert_jax", None)
 
-import tf_keras
-from tensorflowjs.converters import converter
+import tf_keras  # type: ignore[import-untyped]
+from tensorflowjs.converters import converter  # type: ignore[import-untyped]
 
 
-def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
+def clonar_arquitectura_a_tf_keras(modelo_k3: Any) -> Any:
     """Reconstruye el grafo funcional exacto de Keras 3 en tf_keras (reset_after=True)."""
     config = modelo_k3.get_config()
-    tensores = {}
+    tensores: dict[str, Any] = {}
 
     for capa_cfg in config["layers"]:
         clase = capa_cfg["class_name"]
@@ -33,7 +34,7 @@ def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
 
         inbound = capa_cfg["inbound_nodes"][0]["args"][0]
         if isinstance(inbound, list):
-            x_in = [tensores[item["config"]["keras_history"][0]] for item in inbound]
+            x_in: Any = [tensores[item["config"]["keras_history"][0]] for item in inbound]
         else:
             x_in = tensores[inbound["config"]["keras_history"][0]]
 
@@ -79,7 +80,7 @@ def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
 
         tensores[nombre] = capa(x_in)
 
-    def _resolver_capas(lista_capas):
+    def _resolver_capas(lista_capas: list[Any]) -> list[Any]:
         if isinstance(lista_capas[0], str):
             return [tensores[lista_capas[0]]]
         return [tensores[item[0]] for item in lista_capas]
@@ -89,7 +90,7 @@ def clonar_arquitectura_a_tf_keras(modelo_k3) -> tf_keras.Model:
     return tf_keras.Model(inputs=entradas, outputs=salidas, name=config["name"])
 
 
-def exportar():
+def exportar() -> None:
     ruta_keras = Path("models/mejor_gru_no2_v2.keras")
     ruta_saved = Path("saved_model/gru_no2_v2_tf")
     ruta_salida = Path("web/modelo_tfjs")
@@ -104,10 +105,10 @@ def exportar():
     rng = np.random.default_rng(42)
     x_p_test = rng.standard_normal((4, 24, 40)).astype(np.float32)
     x_f_test = rng.standard_normal((4, 6, 15)).astype(np.float32)
-    diff_max = np.max(np.abs(
+    diff_max = float(np.max(np.abs(
         modelo_k3.predict([x_p_test, x_f_test], verbose=0)
         - modelo_tf.predict([x_p_test, x_f_test], verbose=0)
-    ))
+    )))
     print(f"3. Diferencia máxima Keras 3 vs tf_keras: {diff_max:.2e}")
     assert diff_max < 1e-4, f"Discrepancia numérica tras transferir pesos: {diff_max}"
 
