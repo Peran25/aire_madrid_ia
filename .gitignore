@@ -16,6 +16,8 @@ data/*
 *.csv
 *.parquet
 !data/sample_data.parquet
+*.npz
+*.npy
 *.pt
 *.pth
 *.h5
@@ -27,15 +29,17 @@ saved_model/
 !web/modelo_tfjs/
 !web/modelo_tfjs/**
 
-# Cache y herramientas
+# Cache, sistema operativo y herramientas
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 .ipynb_checkpoints/
 .DS_Store
+Thumbs.db
 .idea/
 .vscode/
 
