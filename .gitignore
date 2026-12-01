@@ -44,3 +44,4 @@ Thumbs.db
 .vscode/
 
 reports/entorno.json
+*.patch
